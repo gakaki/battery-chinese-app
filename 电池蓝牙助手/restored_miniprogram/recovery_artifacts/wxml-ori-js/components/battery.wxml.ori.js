@@ -1,0 +1,23 @@
+function(e, s, r, gg) {
+              var z = gz$gwx_2()
+              var xQ = _n('view')
+              _rz(z, xQ, 'class', 0, e, s, gg)
+              var oR = _n('view')
+              _rz(z, oR, 'class', 1, e, s, gg)
+              var fS = _mz(z, 'image', ['class', 2, 'src', 1], [], e, s, gg)
+              _(oR, fS)
+              var cT = _mz(z, 'progress', ['activeColor', 4, 'class', 1, 'percent', 2, 'strokeWidth', 3], [], e, s, gg)
+              _(oR, cT)
+              var hU = _n('text')
+              _rz(z, hU, 'class', 8, e, s, gg)
+              var oV = _oz(z, 9, e, s, gg)
+              _(hU, oV)
+              _(oR, hU)
+              _(xQ, oR)
+              var cW = _mz(z, 'text', ['class', 10, 'style', 1], [], e, s, gg)
+              var oX = _oz(z, 12, e, s, gg)
+              _(cW, oX)
+              _(xQ, cW)
+              _(r, xQ)
+              return r
+          }

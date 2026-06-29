@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/activity_main" android:background="#fff6f6f6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/relativeLayout6" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <FrameLayout android:layout_gravity="center" android:id="@id/flBack" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/back16" android:layout_width="9.0dp" android:layout_height="15.0dp" android:src="@drawable/new_icon_home_buy_back" />
+        </FrameLayout>
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/trajectory" android:layout_centerInParent="true" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff0384e6" android:gravity="center" android:id="@id/textView51" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:text="@string/select_time" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/relativeLayout8" android:layout_below="@id/relativeLayout6">
+        <com.amap.api.maps.MapView android:id="@id/map4" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_button" android:layout_width="60.0dp" android:layout_height="150.0dp" android:layout_marginLeft="30.0dp" android:layout_marginBottom="80.0dp" android:layout_alignParentBottom="true">
+            <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/button_prev" android:background="@drawable/shape2_2" android:layout_width="60.0dp" android:layout_height="30.0dp" android:text="@string/str_prev_day" />
+            <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/button_next" android:background="@drawable/shape2_2" android:layout_width="60.0dp" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:text="@string/str_next_day" />
+            <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/button_three" android:background="@drawable/shape2_2" android:layout_width="60.0dp" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:text="@string/str_next_3day" />
+            <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/button_custom" android:background="@drawable/shape2_2" android:layout_width="60.0dp" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:text="@string/str_custom_day" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/relativeLayout8" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_above="@id/relativeLayout7">
+        <TextView android:gravity="center_vertical" android:id="@id/tv_date_range" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="20.0dp" android:text="@string/str_data_range" android:layout_weight="1.0" />
+        <TextView android:gravity="center_vertical" android:id="@id/tv_total_lic" android:visibility="gone" android:layout_width="120.0dp" android:layout_height="match_parent" android:text="@string/str_total_lic" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/relativeLayout7" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="20.0dp" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/imageView26" android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/new_icon_store_history_play" android:layout_centerVertical="true" />
+        <SeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="2.0dp" android:max="100" android:progress="0" android:thumb="@drawable/icon_store_history_point" android:layout_toLeftOf="@id/textView52" android:layout_toRightOf="@id/imageView26" android:layout_centerVertical="true" style="@style/CustomSeekbarStyle" />
+        <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="center" android:id="@id/textView52" android:background="@drawable/shape1_3" android:layout_width="40.0dp" android:layout_height="30.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="20.0dp" android:text="@string/str_slow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="70.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="70.0dp" android:layout_below="@id/relativeLayout6">
+        <TextView android:textSize="16.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_actual_tips" android:background="@drawable/shape2" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_actual_trajectory_tips" android:layout_alignParentTop="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

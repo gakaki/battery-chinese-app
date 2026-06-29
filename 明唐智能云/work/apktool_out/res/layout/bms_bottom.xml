@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="80.0dp">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/back11" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:src="@drawable/icon_home_buy_back" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5486523100655" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:id="@id/textView1" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="15.0dp" android:text="实时状态" android:layout_centerHorizontal="true" />
+            <View android:id="@id/textView_1view" android:background="@drawable/shape11" android:layout_width="30.0dp" android:layout_height="5.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="#ff8d8d8d" android:gravity="center" android:id="@id/textView2" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="15.0dp" android:text="参数信息" android:layout_centerHorizontal="true" />
+            <View android:id="@id/textView_2view" android:background="@drawable/shape11" android:visibility="invisible" android:layout_width="30.0dp" android:layout_height="5.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textColor="#ff8d8d8d" android:gravity="center" android:id="@id/textView3" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="15.0dp" android:text="BMS控制" android:layout_centerHorizontal="true" />
+            <View android:id="@id/textView_3view" android:background="@drawable/shape11" android:visibility="invisible" android:layout_width="30.0dp" android:layout_height="5.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/aaa" android:background="#3f51b5" android:visibility="gone" android:layout_width="match_parent" android:layout_height="5.0dp" android:layout_above="@id/linearLayout">
+        <ImageView android:id="@id/cursor" android:layout_width="@dimen/main_matrix_width" android:layout_height="@dimen/main_line_height" android:scaleType="matrix" />
+    </LinearLayout>
+    <RelativeLayout android:background="#fff3f3f3" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="#ff8d8d8d" android:gravity="left|center" android:id="@id/text_0_1" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="更新时间：" android:layout_centerVertical="true" />
+        <TextView android:textSize="12.0sp" android:textColor="#ff8d8d8d" android:gravity="left|center" android:id="@id/text_0_2" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_toRightOf="@id/text_0_1" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/animation_imageview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0dp" android:src="@drawable/icon_refush" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <androidx.viewpager.widget.ViewPager android:layout_gravity="center" android:id="@id/vPager" android:persistentDrawingCache="animation" android:layout_width="match_parent" android:layout_height="match_parent" android:flipInterval="30" android:layout_weight="1.0" android:layout_above="@id/aaa" />
+</LinearLayout>

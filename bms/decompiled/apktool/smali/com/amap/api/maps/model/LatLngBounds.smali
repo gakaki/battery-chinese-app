@@ -1,0 +1,910 @@
+.class public final Lcom/amap/api/maps/model/LatLngBounds;
+.super Ljava/lang/Object;
+.source "LatLngBounds.java"
+
+# interfaces
+.implements Landroid/os/Parcelable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/amap/api/maps/model/LatLngBounds$Builder;
+    }
+.end annotation
+
+
+# static fields
+.field private static final CLASSNAME:Ljava/lang/String; = "LatLngBounds"
+
+.field public static final CREATOR:Lcom/amap/api/maps/model/LatLngBoundsCreator;
+
+
+# instance fields
+.field private final mVersionCode:I
+
+.field public final northeast:Lcom/amap/api/maps/model/LatLng;
+
+.field public final southwest:Lcom/amap/api/maps/model/LatLng;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 17
+    new-instance v0, Lcom/amap/api/maps/model/LatLngBoundsCreator;
+
+    invoke-direct {v0}, Lcom/amap/api/maps/model/LatLngBoundsCreator;-><init>()V
+
+    sput-object v0, Lcom/amap/api/maps/model/LatLngBounds;->CREATOR:Lcom/amap/api/maps/model/LatLngBoundsCreator;
+
+    return-void
+.end method
+
+.method constructor <init>(ILcom/amap/api/maps/model/LatLng;Lcom/amap/api/maps/model/LatLng;)V
+    .locals 6
+
+    .line 22
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    if-eqz p2, :cond_2
+
+    if-eqz p3, :cond_1
+
+    .line 34
+    :try_start_0
+    iget-wide v1, p3, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    iget-wide v3, p2, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    cmpg-double v5, v1, v3
+
+    if-ltz v5, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    new-instance v1, Lcom/amap/api/maps/model/RuntimeRemoteException;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "southern latitude exceeds northern latitude ("
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v3, p2, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v3, " > "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v3, p3, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v3, ")"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Lcom/amap/api/maps/model/RuntimeRemoteException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    .line 30
+    :cond_1
+    new-instance v1, Lcom/amap/api/maps/model/RuntimeRemoteException;
+
+    const-string v2, "null northeast"
+
+    invoke-direct {v1, v2}, Lcom/amap/api/maps/model/RuntimeRemoteException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+
+    .line 26
+    :cond_2
+    new-instance v1, Lcom/amap/api/maps/model/RuntimeRemoteException;
+
+    const-string v2, "null southwest"
+
+    invoke-direct {v1, v2}, Lcom/amap/api/maps/model/RuntimeRemoteException;-><init>(Ljava/lang/String;)V
+
+    throw v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    move-exception v1
+
+    const-string v2, "LatLngBounds"
+
+    const-string v3, "the structure parameters are illegal!"
+
+    .line 38
+    invoke-static {v2, v3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 39
+    invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-eqz v1, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    const/4 p1, 0x0
+
+    :goto_1
+    iput p1, p0, Lcom/amap/api/maps/model/LatLngBounds;->mVersionCode:I
+
+    const/4 p1, 0x0
+
+    if-eqz v1, :cond_4
+
+    goto :goto_2
+
+    :cond_4
+    move-object p2, p1
+
+    :goto_2
+    iput-object p2, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    if-eqz v1, :cond_5
+
+    goto :goto_3
+
+    :cond_5
+    move-object p3, p1
+
+    :goto_3
+    iput-object p3, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/amap/api/maps/model/LatLng;Lcom/amap/api/maps/model/LatLng;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    .line 55
+    invoke-direct {p0, v0, p1, p2}, Lcom/amap/api/maps/model/LatLngBounds;-><init>(ILcom/amap/api/maps/model/LatLng;Lcom/amap/api/maps/model/LatLng;)V
+
+    return-void
+.end method
+
+.method static synthetic a(DD)D
+    .locals 0
+
+    .line 15
+    invoke-static {p0, p1, p2, p3}, Lcom/amap/api/maps/model/LatLngBounds;->c(DD)D
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method private a(D)Z
+    .locals 3
+
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 218
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    cmpg-double v2, v0, p1
+
+    if-gtz v2, :cond_0
+
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    cmpg-double v2, p1, v0
+
+    if-gtz v2, :cond_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method private a(Lcom/amap/api/maps/model/LatLngBounds;)Z
+    .locals 11
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_1
+
+    .line 142
+    iget-object v1, p1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    if-eqz v1, :cond_1
+
+    iget-object v2, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    if-nez v2, :cond_0
+
+    goto :goto_0
+
+    .line 147
+    :cond_0
+    iget-wide v1, v1, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    iget-object v3, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v3, v3, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    add-double/2addr v1, v3
+
+    iget-object v3, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v3, v3, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    sub-double/2addr v1, v3
+
+    iget-object v3, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v3, v3, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    sub-double/2addr v1, v3
+
+    iget-object v3, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 149
+    iget-wide v3, v3, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    iget-object v5, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v5, v5, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    sub-double/2addr v3, v5
+
+    iget-object v5, p1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v5, v5, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    add-double/2addr v3, v5
+
+    iget-object v5, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v5, v5, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    sub-double/2addr v3, v5
+
+    .line 151
+    iget-object v5, p1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v5, v5, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    iget-object v7, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v7, v7, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    add-double/2addr v5, v7
+
+    iget-object v7, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v7, v7, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    sub-double/2addr v5, v7
+
+    iget-object v7, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v7, v7, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    sub-double/2addr v5, v7
+
+    iget-object v7, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 153
+    iget-wide v7, v7, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    iget-object v9, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v9, v9, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    sub-double/2addr v7, v9
+
+    iget-object v9, p1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v9, v9, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    add-double/2addr v7, v9
+
+    iget-object p1, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v9, p1, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    sub-double/2addr v7, v9
+
+    .line 155
+    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide v1
+
+    cmpg-double p1, v1, v3
+
+    if-gez p1, :cond_1
+
+    .line 156
+    invoke-static {v5, v6}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide v1
+
+    cmpg-double p1, v1, v7
+
+    if-gez p1, :cond_1
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1
+    :goto_0
+    return v0
+.end method
+
+.method static synthetic b(DD)D
+    .locals 0
+
+    .line 15
+    invoke-static {p0, p1, p2, p3}, Lcom/amap/api/maps/model/LatLngBounds;->d(DD)D
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method private b(D)Z
+    .locals 7
+
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 229
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    iget-object v2, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v2, v2, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x1
+
+    cmpg-double v6, v0, v2
+
+    if-gtz v6, :cond_1
+
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 230
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    cmpg-double v2, v0, p1
+
+    if-gtz v2, :cond_0
+
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    cmpg-double v2, p1, v0
+
+    if-gtz v2, :cond_0
+
+    return v5
+
+    :cond_0
+    return v4
+
+    :cond_1
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 233
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    cmpg-double v2, v0, p1
+
+    if-lez v2, :cond_3
+
+    iget-object v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-wide v0, v0, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    cmpg-double v2, p1, v0
+
+    if-gtz v2, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    return v4
+
+    :cond_3
+    :goto_0
+    return v5
+.end method
+
+.method public static builder()Lcom/amap/api/maps/model/LatLngBounds$Builder;
+    .locals 1
+
+    .line 75
+    new-instance v0, Lcom/amap/api/maps/model/LatLngBounds$Builder;
+
+    invoke-direct {v0}, Lcom/amap/api/maps/model/LatLngBounds$Builder;-><init>()V
+
+    return-object v0
+.end method
+
+.method private static c(DD)D
+    .locals 0
+
+    sub-double/2addr p0, p2
+
+    const-wide p2, 0x4076800000000000L    # 360.0
+
+    add-double/2addr p0, p2
+
+    rem-double/2addr p0, p2
+
+    return-wide p0
+.end method
+
+.method private static d(DD)D
+    .locals 0
+
+    sub-double/2addr p2, p0
+
+    const-wide p0, 0x4076800000000000L    # 360.0
+
+    add-double/2addr p2, p0
+
+    rem-double/2addr p2, p0
+
+    return-wide p2
+.end method
+
+
+# virtual methods
+.method final a()I
+    .locals 1
+
+    iget v0, p0, Lcom/amap/api/maps/model/LatLngBounds;->mVersionCode:I
+
+    return v0
+.end method
+
+.method public final contains(Lcom/amap/api/maps/model/LatLng;)Z
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_0
+
+    return v0
+
+    :cond_0
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    if-eqz v1, :cond_3
+
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    if-nez v1, :cond_1
+
+    goto :goto_0
+
+    .line 96
+    :cond_1
+    iget-wide v1, p1, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    invoke-direct {p0, v1, v2}, Lcom/amap/api/maps/model/LatLngBounds;->a(D)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-wide v1, p1, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    .line 97
+    invoke-direct {p0, v1, v2}, Lcom/amap/api/maps/model/LatLngBounds;->b(D)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_2
+    return v0
+
+    :cond_3
+    :goto_0
+    const-string p1, "LatLngBounds"
+
+    const-string v1, "current LatLngBounds is invalid, please check the structure parameters are legal"
+
+    .line 91
+    invoke-static {p1, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+.end method
+
+.method public final contains(Lcom/amap/api/maps/model/LatLngBounds;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_0
+
+    return v0
+
+    .line 113
+    :cond_0
+    iget-object v1, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    invoke-virtual {p0, v1}, Lcom/amap/api/maps/model/LatLngBounds;->contains(Lcom/amap/api/maps/model/LatLng;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    iget-object p1, p1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 114
+    invoke-virtual {p0, p1}, Lcom/amap/api/maps/model/LatLngBounds;->contains(Lcom/amap/api/maps/model/LatLng;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    const/4 v0, 0x1
+
+    :cond_1
+    return v0
+.end method
+
+.method public final describeContents()I
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    .line 247
+    :cond_0
+    instance-of v1, p1, Lcom/amap/api/maps/model/LatLngBounds;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    .line 250
+    :cond_1
+    check-cast p1, Lcom/amap/api/maps/model/LatLngBounds;
+
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 251
+    iget-object v3, p1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    invoke-virtual {v1, v3}, Lcom/amap/api/maps/model/LatLng;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    iget-object p1, p1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 252
+    invoke-virtual {v1, p1}, Lcom/amap/api/maps/model/LatLng;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    return v0
+
+    :cond_2
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    const/4 v0, 0x2
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x1
+
+    iget-object v2, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    aput-object v2, v0, v1
+
+    .line 239
+    invoke-static {v0}, Lcom/amap/api/col/3sl/dy;->a([Ljava/lang/Object;)I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public final including(Lcom/amap/api/maps/model/LatLng;)Lcom/amap/api/maps/model/LatLngBounds;
+    .locals 17
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v0, p1
+
+    if-nez v0, :cond_0
+
+    return-object v1
+
+    :cond_0
+    iget-object v2, v1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    if-eqz v2, :cond_4
+
+    iget-object v2, v1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    if-nez v2, :cond_1
+
+    goto :goto_2
+
+    .line 178
+    :cond_1
+    iget-wide v2, v2, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    iget-wide v4, v0, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v7
+
+    iget-object v2, v1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 179
+    iget-wide v2, v2, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    iget-wide v4, v0, Lcom/amap/api/maps/model/LatLng;->latitude:D
+
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v2
+
+    iget-object v4, v1, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 180
+    iget-wide v4, v4, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    iget-object v6, v1, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 181
+    iget-wide v9, v6, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    .line 182
+    iget-wide v11, v0, Lcom/amap/api/maps/model/LatLng;->longitude:D
+
+    .line 183
+    invoke-direct {v1, v11, v12}, Lcom/amap/api/maps/model/LatLngBounds;->b(D)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    .line 184
+    invoke-static {v9, v10, v11, v12}, Lcom/amap/api/maps/model/LatLngBounds;->c(DD)D
+
+    move-result-wide v13
+
+    .line 185
+    invoke-static {v4, v5, v11, v12}, Lcom/amap/api/maps/model/LatLngBounds;->d(DD)D
+
+    move-result-wide v15
+
+    cmpg-double v0, v13, v15
+
+    if-gez v0, :cond_2
+
+    move-wide v9, v11
+
+    goto :goto_0
+
+    :cond_2
+    move-wide v12, v11
+
+    goto :goto_1
+
+    :cond_3
+    :goto_0
+    move-wide v12, v4
+
+    .line 193
+    :goto_1
+    :try_start_0
+    new-instance v0, Lcom/amap/api/maps/model/LatLngBounds;
+
+    new-instance v4, Lcom/amap/api/maps/model/LatLng;
+
+    const/4 v11, 0x0
+
+    move-object v6, v4
+
+    invoke-direct/range {v6 .. v11}, Lcom/amap/api/maps/model/LatLng;-><init>(DDZ)V
+
+    new-instance v5, Lcom/amap/api/maps/model/LatLng;
+
+    const/4 v14, 0x0
+
+    move-object v9, v5
+
+    move-wide v10, v2
+
+    invoke-direct/range {v9 .. v14}, Lcom/amap/api/maps/model/LatLng;-><init>(DDZ)V
+
+    invoke-direct {v0, v4, v5}, Lcom/amap/api/maps/model/LatLngBounds;-><init>(Lcom/amap/api/maps/model/LatLng;Lcom/amap/api/maps/model/LatLng;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    .line 196
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-object v1
+
+    :cond_4
+    :goto_2
+    const-string v0, "LatLngBounds"
+
+    const-string v2, "current LatLngBounds is invalid, please check the structure parameters are legal"
+
+    .line 174
+    invoke-static {v0, v2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-object v1
+.end method
+
+.method public final intersects(Lcom/amap/api/maps/model/LatLngBounds;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_0
+
+    return v0
+
+    :cond_0
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    if-eqz v1, :cond_4
+
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    if-nez v1, :cond_1
+
+    goto :goto_1
+
+    .line 138
+    :cond_1
+    invoke-direct {p0, p1}, Lcom/amap/api/maps/model/LatLngBounds;->a(Lcom/amap/api/maps/model/LatLngBounds;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    invoke-direct {p1, p0}, Lcom/amap/api/maps/model/LatLngBounds;->a(Lcom/amap/api/maps/model/LatLngBounds;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    return v0
+
+    :cond_3
+    :goto_0
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_4
+    :goto_1
+    const-string p1, "LatLngBounds"
+
+    const-string v1, "current LatLngBounds is invalid, please check the structure parameters are legal"
+
+    .line 134
+    invoke-static {p1, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    const-string v0, "southwest"
+
+    iget-object v1, p0, Lcom/amap/api/maps/model/LatLngBounds;->southwest:Lcom/amap/api/maps/model/LatLng;
+
+    .line 258
+    invoke-static {v0, v1}, Lcom/amap/api/col/3sl/dy;->a(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "northeast"
+
+    iget-object v2, p0, Lcom/amap/api/maps/model/LatLngBounds;->northeast:Lcom/amap/api/maps/model/LatLng;
+
+    .line 259
+    invoke-static {v1, v2}, Lcom/amap/api/col/3sl/dy;->a(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    filled-new-array {v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 257
+    invoke-static {v0}, Lcom/amap/api/col/3sl/dy;->a([Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final writeToParcel(Landroid/os/Parcel;I)V
+    .locals 0
+
+    .line 278
+    invoke-static {p0, p1, p2}, Lcom/amap/api/maps/model/LatLngBoundsCreator;->a(Lcom/amap/api/maps/model/LatLngBounds;Landroid/os/Parcel;I)V
+
+    return-void
+.end method

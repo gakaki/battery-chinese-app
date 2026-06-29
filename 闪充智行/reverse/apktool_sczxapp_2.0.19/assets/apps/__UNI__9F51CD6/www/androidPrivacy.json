@@ -1,0 +1,38 @@
+{
+    "version" : "1",
+    "prompt" : "template",
+    "title" : "温馨提示",
+    "message" : "　　欢迎使用“闪充智行APP”，在您使用本软件的过程中，为了提供更优质更安全的服务，我们会对您的部分个人信息(包括设备机型操作系统及版本、客户端版本、包名、检索应用程序、Android ID、IMEI、IMSI、MAC地址、SSID、硬件序列号、蓝牙设备地址 IP 个人信息)进行收集、使用。同时，我们也非常重视您的个人信息和隐私保护。在您使用“闪充智行”服务之前，请仔细阅读<br/> <a href=\"https://ossykdedev.de-wincle.cn/image/shanchongzhixing/file/闪充智行用户协议.htm\">《用户协议》</a>和<a href=\"https://ossykdedev.de-wincle.cn/image/shanchongzhixing/file/闪充网隐私政策.htm\">《隐私协议》</a>了解详细信息。如果你同意，请点击下面按钮开始接受我们的服务。",
+    "buttonAccept" : "同意并接受",
+    "buttonRefuse" : "暂不同意",
+    "hrefLoader" : "system",
+    "backToExit" : "false",
+    "second" : {
+        "title" : "确认提示",
+        "message" : "　　进入应用前，你需先同意<a href=\"https://ossykdedev.de-wincle.cn/image/shanchongzhixing/file/闪充智行用户协议.htm\">《服务协议》</a>和<a href=\"https://ossykdedev.de-wincle.cn/image/shanchongzhixing/file/闪充网隐私政策.htm\">《隐私政策》</a>，同意相关协议后才能为您提供全面的服务。",
+        "buttonAccept" : "同意并继续",
+        "buttonRefuse" : "不同意"
+    },
+    "disagreeMode" : {
+        "support" : false,
+        "loadNativePlugins" : false,
+        "visitorEntry" : false,
+        "showAlways" : false
+    },
+    "styles" : {
+        "backgroundColor" : "#ffffff",
+        "borderRadius" : "5px",
+        "title" : {
+            "color" : "#333333"
+        },
+        "buttonAccept" : {
+            "color" : "#2dd633"
+        },
+        "buttonRefuse" : {
+            "color" : "#2dd633"
+        },
+        "buttonVisitor" : {
+            "color" : "#00ffff"
+        }
+    }
+}

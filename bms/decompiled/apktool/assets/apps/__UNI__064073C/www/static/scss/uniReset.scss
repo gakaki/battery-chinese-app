@@ -1,0 +1,18 @@
+@import './variable.scss';
+
+// ::v-deep .uni-table-th {
+// 	padding: 4px 2px !important;
+// 	color: $theme-color !important;
+// }
+
+// 日期选择在fixed弹窗下变窄的bug
+::v-deep .uni-calendar {
+  .uni-calendar__mask {
+    left: unset;
+    width: 100vw;
+  }
+  .uni-calendar--fixed {
+    left: unset;
+    width: 100vw;
+  }
+}

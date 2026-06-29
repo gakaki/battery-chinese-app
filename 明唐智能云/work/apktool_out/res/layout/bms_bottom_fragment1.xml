@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <LinearLayout android:textSize="17.0sp" android:textStyle="bold" android:gravity="left|center" android:background="@drawable/icon_store_bms_battery" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="F2315642001">
+                    <TextView android:background="@drawable/shape7_1" android:layout_width="100.0dp" android:layout_height="match_parent" />
+                </LinearLayout>
+                <TextView android:textSize="36.0sp" android:textStyle="bold" android:textColor="#ff0384e6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="60%" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="总电压" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="72.62V" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="剩余容量" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="100%" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#fff3f3f3" android:layout_width="match_parent" android:layout_height="10.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="充电保护" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="硬控保护" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="放电保护" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="正常" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="电池超温" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="正常" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="电池温度" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="25.52℃" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="保护板超温" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="正常" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="保护板温度" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="61.03℃" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#fff3f3f3" android:layout_width="match_parent" android:layout_height="10.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="被动均衡" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="关闭" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="循环次数" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="0次" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="低温保护" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="正常" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="电池串数" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="17串" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="充电电流" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="放电电流" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="版  本 号" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="1.1" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="#ff5d636a" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:text="厂商编码" android:layout_alignParentLeft="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="20.0dp" android:text="MT01_BM109_SY_17S_45A_MT" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <View android:background="#ffe5e5e5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

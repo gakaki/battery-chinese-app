@@ -1,0 +1,13 @@
+{
+  "usingComponents": {
+    "cu-custom": "/colorui/components/cu-custom",
+    "item-three-view": "/components/item2",
+    "item-view": "/components/item",
+    "nodataview": "/components/nodataview",
+    "sigle-item-view": "/components/item3"
+  },
+  "component": true,
+  "componentGenerics": {
+    "scoped-slots-default": true
+  }
+}

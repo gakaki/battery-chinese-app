@@ -1,0 +1,25 @@
+package com.dcloud.zxing2.client.result;
+
+import com.dcloud.zxing2.Result;
+
+/* JADX INFO: compiled from: r8-map-id-4693bad0aaa94051d701483b5008bd96bc8e944ba1f0761f87775fd00bab3ef9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class BookmarkDoCoMoResultParser extends AbstractDoCoMoResultParser {
+    @Override // com.dcloud.zxing2.client.result.ResultParser
+    public URIParsedResult parse(Result result) {
+        String text = result.getText();
+        if (!text.startsWith("MEBKM:")) {
+            return null;
+        }
+        String strMatchSingleDoCoMoPrefixedField = AbstractDoCoMoResultParser.matchSingleDoCoMoPrefixedField("TITLE:", text, true);
+        String[] strArrMatchDoCoMoPrefixedField = AbstractDoCoMoResultParser.matchDoCoMoPrefixedField("URL:", text, true);
+        if (strArrMatchDoCoMoPrefixedField == null) {
+            return null;
+        }
+        String str = strArrMatchDoCoMoPrefixedField[0];
+        if (URIResultParser.isBasicallyValidURI(str)) {
+            return new URIParsedResult(str, strMatchSingleDoCoMoPrefixedField);
+        }
+        return null;
+    }
+}

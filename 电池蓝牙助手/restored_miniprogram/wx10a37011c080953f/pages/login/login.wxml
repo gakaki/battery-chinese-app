@@ -1,0 +1,20 @@
+<view class="login-page">
+    <cu-custom bgColor="bg-white" isBack="{{true}}">
+        <view slot="backText">返回</view>
+        <view slot="content">登录</view>
+    </cu-custom>
+    <image class="login_bg" mode="widthFix" src="../../static/login/bg_login.png"></image>
+    <view class="info">
+        <view class="account bg-white">
+            <view class="h">
+                <image class="icon" src="../../static/login/icon_account.png"></image>
+                <input placeholder="账号" value="{{form.username}}"></input>
+            </view>
+            <view class="h">
+                <image class="icon" src="../../static/login/icon_lock.png"></image>
+                <input password placeholder="密码" value="{{form.password}}"></input>
+            </view>
+            <button class="commit bg-btn-blue" bindtap="login">登录</button>
+        </view>
+    </view>
+</view>

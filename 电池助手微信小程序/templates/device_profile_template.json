@@ -1,0 +1,55 @@
+{
+  "profileName": "unknown-bms-profile",
+  "source": {
+    "evidenceTable": "templates/ble_evidence_table.csv",
+    "confirmedFrom": []
+  },
+  "scanFilters": {
+    "deviceNamePrefixes": [],
+    "serviceUuids": [],
+    "manufacturerDataHints": []
+  },
+  "gatt": {
+    "serviceUuid": "",
+    "writeCharacteristicUuid": "",
+    "notifyCharacteristicUuid": "",
+    "readCharacteristicUuids": []
+  },
+  "commands": {
+    "initial": [],
+    "poll": []
+  },
+  "decoder": {
+    "frameHeader": "",
+    "endianness": "unknown",
+    "checksum": "unknown",
+    "fields": [
+      {
+        "name": "soc_pct",
+        "source": "notify",
+        "offset": null,
+        "length": null,
+        "type": "uint",
+        "scale": 1,
+        "unit": "%",
+        "confidence": "low"
+      },
+      {
+        "name": "voltageDelta_mV",
+        "source": "notify",
+        "offset": null,
+        "length": null,
+        "type": "uint",
+        "scale": 1,
+        "unit": "mV",
+        "confidence": "low"
+      }
+    ]
+  },
+  "polling": {
+    "intervalSeconds": 60,
+    "timeoutMs": 5000,
+    "retryCount": 2
+  }
+}
+

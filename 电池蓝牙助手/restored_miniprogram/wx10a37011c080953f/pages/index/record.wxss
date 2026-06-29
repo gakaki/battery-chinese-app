@@ -1,0 +1,6 @@
+page{background:#f9f9f9}
+.list,.list .item{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.list .item{background:#fff;border-radius:20rpx;margin-left:20rpx;margin-right:20rpx;margin-top:20rpx;padding:20rpx}
+.list .item .h{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-flex-wrap:wrap;flex-wrap:wrap}
+.list .item .h .iv{margin-bottom:5rpx;margin-left:10rpx}
+.list .item .h .iv .cover{border-radius:10rpx;height:160rpx;width:150rpx}

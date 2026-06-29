@@ -1,0 +1,4 @@
+case_id,time,phone,app_action,screen_value,device_name,device_addr,service_uuid,char_uuid,handle,operation,direction,payload_hex,payload_len,parsed_field,parsed_value,unit,endianness,scale,confidence,note
+001,2026-06-15T20:30:00+08:00,Android,进入电池详情页,,待填,待填,待填,待填,0x0000,write_cmd,phone->device,,0,query_status,,,,,low,
+001,2026-06-15T20:30:00+08:00,Android,进入电池详情页,,待填,待填,待填,待填,0x0000,notify,device->phone,,0,soc_percent,,%,,,low,
+

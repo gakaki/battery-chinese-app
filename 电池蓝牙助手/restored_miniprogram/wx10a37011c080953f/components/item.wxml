@@ -1,0 +1,7 @@
+<view class="item text-df">
+    <view class="h">
+        <view class="l">{{l}}</view>
+        <view class="cusline">|</view>
+        <view class="r">{{r}}</view>
+    </view>
+</view>

@@ -1,0 +1,20 @@
+.theme-direction .theme-content .title{color:#333;font-size:32rpx;font-weight:700;text-align:center}
+.theme-direction .theme-content .des{color:#666;font-size:26rpx;line-height:1.6;margin-top:40rpx;text-align:justify}
+.theme-direction .theme-content .des .link{text-decoration:underline}
+.theme-direction .theme-content .btns{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;margin-top:48rpx}
+.theme-direction .theme-content .btns .item{-webkit-align-items:center;align-items:center;border:none;border-radius:16rpx;box-sizing:border-box;display:-webkit-flex;display:flex;height:80rpx;justify-content:space-between;-webkit-justify-content:center;justify-content:center;width:244rpx}
+.theme-direction .theme-content .btns .reject{background:#f4f4f5;color:#909399;margin-top:15rpx;width:100%}
+.theme-direction .theme-content .btns .agree{color:#fff;width:100%}
+.theme-normal .theme-content .title{color:#333;font-size:32rpx;font-weight:700;text-align:center}
+.theme-normal .theme-content .des{color:#666;font-size:26rpx;line-height:1.6;margin-top:40rpx;text-align:justify}
+.theme-normal .theme-content .des .link{color:#07c160;text-decoration:underline}
+.theme-normal .theme-content .btns{display:-webkit-flex;display:flex;margin-top:48rpx}
+.theme-normal .theme-content .btns .item{-webkit-align-items:center;align-items:center;border:none;border-radius:16rpx;box-sizing:border-box;display:-webkit-flex;display:flex;height:80rpx;justify-content:space-between;-webkit-justify-content:center;justify-content:center;width:244rpx}
+.theme-normal .theme-content .btns .reject{background:#f4f4f5;color:#909399}
+.theme-normal .theme-content .btns .agree{background:#07c160;color:#fff}
+.theme{-webkit-align-items:center;align-items:center;bottom:0;display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;left:0;position:fixed;right:0;top:0;z-index:9999999}
+.theme .theme-content{background:#fff;border-radius:16rpx;box-sizing:border-box;padding:48rpx;width:632rpx}
+.btn-normal{background:none;border:none;border-radius:0;box-shadow:none;color:inherit;display:block;font-size:unset;line-height:normal;margin:0;overflow:visible;padding:0;text-align:unset}
+.btn-normal:after{border:none}
+.btn-normal.button-hover{color:inherit}
+wx-button:after{border:none;content:none}

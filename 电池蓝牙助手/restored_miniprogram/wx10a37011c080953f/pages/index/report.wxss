@@ -1,0 +1,8 @@
+page{background:#fff}
+.item,.title{margin-left:60rpx;margin-right:60rpx}
+.item{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;min-height:10rpx}
+.item .area{background:#f2f2f2;border-radius:10rpx;padding:20rpx;width:100%}
+.line{background:#7d7d7d;height:1rpx;margin-left:60rpx;margin-right:60rpx}
+.picture{margin-left:30rpx;margin-right:30rpx}
+.bom{-webkit-align-items:center;align-items:center;bottom:20rpx;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;-webkit-justify-content:center;justify-content:center;left:0rpx;position:fixed;width:100%}
+.bom .confirm{border-radius:18rpx;height:100rpx;width:630rpx}

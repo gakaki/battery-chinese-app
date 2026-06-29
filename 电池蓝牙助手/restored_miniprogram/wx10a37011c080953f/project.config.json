@@ -1,0 +1,32 @@
+{
+    "appid": "wx10a37011c080953f",
+    "projectname": "蓝牙电池助手",
+    "compileType": "miniprogram",
+    "libVersion": "3.13.2",
+    "setting": {
+        "urlCheck": false,
+        "es6": true,
+        "postcss": true,
+        "minified": false,
+        "coverView": false,
+        "ignoreUploadUnusedFiles": true
+    },
+    "condition": {
+        "miniprogram": {
+            "list": [
+                {
+                    "name": "蓝牙列表",
+                    "pathName": "pages/index/index",
+                    "query": "",
+                    "launchMode": "default"
+                },
+                {
+                    "name": "电池控制",
+                    "pathName": "pages/index/device",
+                    "query": "",
+                    "launchMode": "default"
+                }
+            ]
+        }
+    }
+}

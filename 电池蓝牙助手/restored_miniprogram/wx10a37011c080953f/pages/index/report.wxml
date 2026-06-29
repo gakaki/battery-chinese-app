@@ -1,0 +1,19 @@
+<view class="report-page">
+    <cu-custom bgColor="bg-white" isBack="{{true}}">
+        <view slot="content">故障上报</view>
+    </cu-custom>
+    <view class="title">序列号</view>
+    <view class="item">
+        <input class="area" placeholder="请填写序列号" value="{{info.serialNo}}"></input>
+    </view>
+    <view class="title">故障描述</view>
+    <view class="item">
+        <textarea class="area" placeholder="请填写故障描述" value="{{info.failDescribe}}"></textarea>
+    </view>
+    <view class="picture">
+        <selectpicture id="selectpicture"></selectpicture>
+    </view>
+    <view class="bom">
+        <button class="confirm cu-btn bg-btn-blue" bindtap="comit">提交</button>
+    </view>
+</view>

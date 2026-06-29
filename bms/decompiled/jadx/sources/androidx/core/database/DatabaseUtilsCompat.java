@@ -1,0 +1,33 @@
+package androidx.core.database;
+
+import android.text.TextUtils;
+import com.taobao.weex.p023el.parse.Operators;
+
+/* JADX INFO: loaded from: classes.dex */
+@Deprecated
+public final class DatabaseUtilsCompat {
+    private DatabaseUtilsCompat() {
+    }
+
+    @Deprecated
+    public static String concatenateWhere(String a, String b) {
+        if (TextUtils.isEmpty(a)) {
+            return b;
+        }
+        if (TextUtils.isEmpty(b)) {
+            return a;
+        }
+        return Operators.BRACKET_START_STR + a + ") AND (" + b + Operators.BRACKET_END_STR;
+    }
+
+    @Deprecated
+    public static String[] appendSelectionArgs(String[] originalValues, String[] newValues) {
+        if (originalValues == null || originalValues.length == 0) {
+            return newValues;
+        }
+        String[] strArr = new String[originalValues.length + newValues.length];
+        System.arraycopy(originalValues, 0, strArr, 0, originalValues.length);
+        System.arraycopy(newValues, 0, strArr, originalValues.length, newValues.length);
+        return strArr;
+    }
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:background="@drawable/shape5" android:layout_width="match_parent" android:layout_height="150.0dp">
+                    <RelativeLayout android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="30.0dp">
+                        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/back1" android:padding="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_home_buy_back2" android:layout_centerVertical="true" />
+                        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mine" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="70.0dp" android:layout_marginRight="20.0dp">
+                        <FrameLayout android:id="@id/main_act_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <de.hdodenhof.circleimageview.CircleImageView android:gravity="center" android:layout_gravity="center" android:id="@id/main_frag_picture_iv" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true" />
+                        </FrameLayout>
+                        <TextView android:textSize="21.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/tvPhone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_centerInParent="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@drawable/shape7" android:layout_width="match_parent" android:layout_height="80.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="30.0dp" />
+            </LinearLayout>
+            <androidx.cardview.widget.CardView android:layout_gravity="center|bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="4.0dp" app:cardCornerRadius="4.0dp">
+                <LinearLayout android:gravity="center" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="88.0dp">
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llWarranty" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:background="@drawable/new_icon_my_order" android:layout_width="31.0dp" android:layout_height="31.0dp" />
+                        <TextView android:textSize="@dimen/text_size_normal_14" android:textColor="#ff333333" android:gravity="center" android:layout_gravity="center" android:id="@id/textView18" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/repair_record" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llLangage" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:background="@drawable/new_icon_my_langage" android:layout_width="31.0dp" android:layout_height="31.0dp" />
+                        <TextView android:textSize="@dimen/text_size_normal_14" android:textColor="#ff333333" android:gravity="center" android:layout_gravity="center" android:id="@id/textView22" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/multilingualism" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llSetting" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:background="@drawable/new_icon_my_setting" android:layout_width="31.0dp" android:layout_height="31.0dp" />
+                        <TextView android:textSize="@dimen/text_size_normal_14" android:textColor="#ff333333" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/textView23" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/notification_settings" android:lines="1" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="22.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="22.0dp">
+            <RelativeLayout android:id="@id/rlUserAgreement" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@drawable/new_icon_my_news" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:id="@id/textView25" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/user_agreement_privacy_policy" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rlChangePwd" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@drawable/new_icon_my_password" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:id="@id/textView19" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/change_password" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_bindPhone" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@mipmap/icon_phone" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:id="@id/tvBindPhone" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/str_bindPhone" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/secureSet" android:visibility="gone" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@drawable/icon_protect" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:id="@id/textViewSec" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/str_secure_set" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rlAppVersion" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@drawable/new_icon_my_step" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/app_version" android:layout_centerVertical="true" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff5d636a" android:id="@id/tvVersion" android:layout_width="50.0dp" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rlAbout" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@drawable/new_icon_my_about" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:id="@id/textView24" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/about_ting_and_tang" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rlQuestion" android:visibility="gone" android:layout_width="match_parent" android:layout_height="42.0dp">
+                <ImageView android:background="@drawable/icon_question" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_centerVertical="true" />
+                <TextView android:textSize="15.0sp" android:id="@id/tvQuestion" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="@string/str_normal_question" android:layout_centerVertical="true" />
+                <ImageView android:background="@drawable/icon_member_btn_more" android:layout_width="7.0dp" android:layout_height="12.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="16.0sp" android:textColor="#ffff4a4a" android:gravity="center" android:layout_gravity="center" android:id="@id/textView14" android:background="@drawable/shape1_1" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="42.0dp" android:layout_marginRight="40.0dp" android:text="@string/logout" />
+    </LinearLayout>
+</RelativeLayout>

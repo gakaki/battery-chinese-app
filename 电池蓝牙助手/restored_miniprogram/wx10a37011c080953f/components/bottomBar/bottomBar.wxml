@@ -1,0 +1,5 @@
+<view class="cu-bar tabbar" style="background:#fff;">
+    <block wx:for="{{tabList}}" wx:key="code">
+        <view class="{{index == tabbarIndex ? 'cf' : 'c'}}" bindtap="switchPage" data-index="{{index}}">{{item.name}}</view>
+    </block>
+</view>

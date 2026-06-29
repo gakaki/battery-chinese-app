@@ -1,0 +1,6 @@
+.battery-parent{-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center}
+.battery,.battery-parent{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.battery{overflow:hidden;position:relative}
+.battery,.battery .battery-icon{height:84rpx;width:48rpx}
+.battery .battery-pro{bottom:15rpx;height:48rpx;left:-10rpx;position:absolute;-webkit-transform:rotate(270deg);transform:rotate(270deg);width:70rpx}
+.battery .battery-name{height:84rpx;position:absolute;text-align:center;width:48rpx}

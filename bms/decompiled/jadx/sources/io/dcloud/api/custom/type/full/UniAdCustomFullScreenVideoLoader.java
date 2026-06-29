@@ -1,0 +1,14 @@
+package io.dcloud.api.custom.type.full;
+
+import android.app.Activity;
+import io.dcloud.api.custom.type.UniAdCustomBaseLoader;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class UniAdCustomFullScreenVideoLoader extends UniAdCustomBaseLoader {
+    public abstract void show(Activity activity);
+
+    @Override // io.dcloud.api.custom.type.UniAdCustomBaseLoader
+    public final void show(Object obj) {
+        show((Activity) obj);
+    }
+}

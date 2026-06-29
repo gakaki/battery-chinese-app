@@ -1,0 +1,36 @@
+package com.bun.miitmdid.a;
+
+import android.content.Context;
+import com.bun.miitmdid.a.c.c;
+import org.json.JSONObject;
+
+/* JADX INFO: loaded from: classes.dex */
+public class a implements b {
+    public C0041a a = new C0041a(this);
+
+    /* JADX INFO: renamed from: com.bun.miitmdid.a.a$a, reason: collision with other inner class name */
+    public class C0041a {
+        public com.bun.miitmdid.a.c.a a;
+        public com.bun.miitmdid.a.c.b b;
+
+        /* JADX INFO: renamed from: c, reason: collision with root package name */
+        public c f355c;
+
+        public C0041a(a aVar) {
+        }
+    }
+
+    private a() {
+    }
+
+    public static native a a(Context context);
+
+    private static native boolean a(a aVar, JSONObject jSONObject);
+
+    private static native boolean b(a aVar, JSONObject jSONObject);
+
+    private static native boolean c(a aVar, JSONObject jSONObject);
+
+    @Override // com.bun.miitmdid.a.b
+    public native String a();
+}

@@ -1,0 +1,16 @@
+<view class="cu-custom">
+    <view class="cu-bar fixed {{bgColor}}" style="{{style}}">
+        <view wx:if="{{isBack}}" class="action text-bold" bindtap="BackPage">
+            <text wx:if="{{isBackArrow}}" class="cuIcon-back"></text>
+            <slot name="backText"></slot>
+        </view>
+        <slot name="left"></slot>
+        <view class="content text-bold">
+            <slot name="content"></slot>
+        </view>
+        <view class="right">
+            <slot name="right"></slot>
+        </view>
+    </view>
+    <view style="{{style}}"></view>
+</view>

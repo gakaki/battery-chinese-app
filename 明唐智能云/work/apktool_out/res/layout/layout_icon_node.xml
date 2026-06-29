@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.github.johnkil.print.PrintView android:id="@id/arrow_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" app:iconColor="#12558c" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="20.0dp" app:iconText="@string/ic_keyboard_arrow_right" />
+    <com.github.johnkil.print.PrintView android:id="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/arrow_icon" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" app:iconColor="#12558c" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="24.0dp" app:iconText="@string/ic_email" />
+    <TextView android:textSize="16.0sp" android:id="@id/node_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toLeftOf="@id/buttonsContainer" android:layout_toRightOf="@id/icon" android:layout_centerVertical="true" />
+    <LinearLayout android:id="@id/buttonsContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <com.github.johnkil.print.PrintView android:id="@id/btn_addFolder" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="#99cc00" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="20.0dp" app:iconText="@string/ic_add" />
+        <com.github.johnkil.print.PrintView android:id="@id/btn_delete" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="#ff4444" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="20.0dp" app:iconText="@string/ic_close" />
+    </LinearLayout>
+</RelativeLayout>

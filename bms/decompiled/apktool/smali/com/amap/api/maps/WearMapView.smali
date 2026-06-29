@@ -1,0 +1,828 @@
+.class public Lcom/amap/api/maps/WearMapView;
+.super Landroid/view/ViewGroup;
+.source "WearMapView.java"
+
+# interfaces
+.implements Lcom/amap/api/maps/BaseMapView;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/amap/api/maps/WearMapView$OnDismissCallback;
+    }
+.end annotation
+
+
+# static fields
+.field private static pointX:I
+
+.field private static pointY:I
+
+
+# instance fields
+.field private final TAG:Ljava/lang/String;
+
+.field private aMap:Lcom/amap/api/maps/AMap;
+
+.field private mMapView:Landroid/view/View;
+
+.field private mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+.field private mapFragmentDelegate:Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+.field private visibility:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    .line 52
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;)V
+
+    const-string v0, "WearMapView"
+
+    iput-object v0, p0, Lcom/amap/api/maps/WearMapView;->TAG:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    .line 53
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setContext(Landroid/content/Context;)V
+
+    .line 54
+    invoke-static {p1}, Lcom/amap/api/maps/WearMapView;->a(Landroid/content/Context;)V
+
+    .line 55
+    invoke-direct {p0, p1}, Lcom/amap/api/maps/WearMapView;->b(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 2
+
+    .line 66
+    invoke-direct {p0, p1, p2}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    const-string v0, "WearMapView"
+
+    iput-object v0, p0, Lcom/amap/api/maps/WearMapView;->TAG:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    const v1, 0x10100dc
+
+    .line 68
+    invoke-interface {p2, v1, v0}, Landroid/util/AttributeSet;->getAttributeIntValue(II)I
+
+    move-result p2
+
+    iput p2, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    .line 69
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object p2
+
+    invoke-interface {p2, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setContext(Landroid/content/Context;)V
+
+    .line 70
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object p2
+
+    iget v0, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    invoke-interface {p2, v0}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setVisibility(I)V
+
+    .line 72
+    invoke-static {p1}, Lcom/amap/api/maps/WearMapView;->a(Landroid/content/Context;)V
+
+    .line 73
+    invoke-direct {p0, p1}, Lcom/amap/api/maps/WearMapView;->b(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 1
+
+    .line 83
+    invoke-direct {p0, p1, p2, p3}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    const-string p3, "WearMapView"
+
+    iput-object p3, p0, Lcom/amap/api/maps/WearMapView;->TAG:Ljava/lang/String;
+
+    const/4 p3, 0x0
+
+    iput p3, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    const v0, 0x10100dc
+
+    .line 85
+    invoke-interface {p2, v0, p3}, Landroid/util/AttributeSet;->getAttributeIntValue(II)I
+
+    move-result p2
+
+    iput p2, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    .line 86
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object p2
+
+    invoke-interface {p2, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setContext(Landroid/content/Context;)V
+
+    .line 87
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object p2
+
+    iget p3, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    invoke-interface {p2, p3}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setVisibility(I)V
+
+    .line 89
+    invoke-static {p1}, Lcom/amap/api/maps/WearMapView;->a(Landroid/content/Context;)V
+
+    .line 90
+    invoke-direct {p0, p1}, Lcom/amap/api/maps/WearMapView;->b(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lcom/amap/api/maps/AMapOptions;)V
+    .locals 1
+
+    .line 99
+    invoke-direct {p0, p1}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;)V
+
+    const-string v0, "WearMapView"
+
+    iput-object v0, p0, Lcom/amap/api/maps/WearMapView;->TAG:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/amap/api/maps/WearMapView;->visibility:I
+
+    .line 101
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setContext(Landroid/content/Context;)V
+
+    .line 102
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0, p2}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setOptions(Lcom/amap/api/maps/AMapOptions;)V
+
+    .line 104
+    invoke-static {p1}, Lcom/amap/api/maps/WearMapView;->a(Landroid/content/Context;)V
+
+    .line 105
+    invoke-direct {p0, p1}, Lcom/amap/api/maps/WearMapView;->b(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method private static a(Landroid/content/Context;)V
+    .locals 1
+
+    const-string v0, "window"
+
+    .line 260
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/view/WindowManager;
+
+    if-eqz p0, :cond_1
+
+    .line 263
+    invoke-interface {p0}, Landroid/view/WindowManager;->getDefaultDisplay()Landroid/view/Display;
+
+    move-result-object p0
+
+    .line 264
+    new-instance v0, Landroid/graphics/Point;
+
+    invoke-direct {v0}, Landroid/graphics/Point;-><init>()V
+
+    if-eqz p0, :cond_0
+
+    .line 266
+    invoke-virtual {p0, v0}, Landroid/view/Display;->getSize(Landroid/graphics/Point;)V
+
+    .line 268
+    :cond_0
+    iget p0, v0, Landroid/graphics/Point;->x:I
+
+    sput p0, Lcom/amap/api/maps/WearMapView;->pointX:I
+
+    .line 269
+    iget p0, v0, Landroid/graphics/Point;->y:I
+
+    sput p0, Lcom/amap/api/maps/WearMapView;->pointY:I
+
+    :cond_1
+    return-void
+.end method
+
+.method private static a(Landroid/view/View;)V
+    .locals 4
+
+    .line 352
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    .line 354
+    new-instance v0, Landroid/view/ViewGroup$LayoutParams;
+
+    const/4 v1, -0x2
+
+    invoke-direct {v0, v1, v1}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    .line 357
+    :cond_0
+    iget v1, v0, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    const/4 v3, 0x0
+
+    if-lez v1, :cond_1
+
+    .line 360
+    invoke-static {v1, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v1
+
+    goto :goto_0
+
+    .line 362
+    :cond_1
+    invoke-static {v3, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v1
+
+    .line 365
+    :goto_0
+    iget v0, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    if-lez v0, :cond_2
+
+    .line 368
+    invoke-static {v0, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v0
+
+    goto :goto_1
+
+    .line 370
+    :cond_2
+    invoke-static {v3, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v0
+
+    .line 373
+    :goto_1
+    invoke-virtual {p0, v1, v0}, Landroid/view/View;->measure(II)V
+
+    return-void
+.end method
+
+.method private b(Landroid/content/Context;)V
+    .locals 3
+
+    .line 275
+    new-instance v0, Lcom/amap/api/maps/SwipeDismissView;
+
+    invoke-direct {v0, p1, p0}, Lcom/amap/api/maps/SwipeDismissView;-><init>(Landroid/content/Context;Landroid/view/View;)V
+
+    iput-object v0, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    .line 276
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v0, 0x41f00000    # 30.0f
+
+    mul-float p1, p1, v0
+
+    const/high16 v0, 0x3f000000    # 0.5f
+
+    add-float/2addr p1, v0
+
+    float-to-int p1, p1
+
+    .line 277
+    new-instance v0, Landroid/view/ViewGroup$LayoutParams;
+
+    sget v1, Lcom/amap/api/maps/WearMapView;->pointY:I
+
+    invoke-direct {v0, p1, v1}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    iget-object p1, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    const/4 v1, 0x0
+
+    .line 278
+    invoke-static {v1, v1, v1, v1}, Landroid/graphics/Color;->argb(IIII)I
+
+    move-result v2
+
+    invoke-virtual {p1, v2}, Lcom/amap/api/maps/SwipeDismissView;->setBackgroundColor(I)V
+
+    .line 279
+    invoke-static {v1, v1, v1, v1}, Landroid/graphics/Color;->argb(IIII)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Lcom/amap/api/maps/WearMapView;->setBackgroundColor(I)V
+
+    iget-object p1, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    .line 281
+    invoke-virtual {p0, p1, v0}, Lcom/amap/api/maps/WearMapView;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getMap()Lcom/amap/api/maps/AMap;
+    .locals 2
+
+    .line 132
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    .line 135
+    :try_start_0
+    invoke-interface {v0}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->getMap()Lcom/autonavi/amap/mapcore/interfaces/IAMap;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-nez v0, :cond_0
+
+    return-object v1
+
+    :cond_0
+    iget-object v1, p0, Lcom/amap/api/maps/WearMapView;->aMap:Lcom/amap/api/maps/AMap;
+
+    if-nez v1, :cond_1
+
+    .line 143
+    new-instance v1, Lcom/amap/api/maps/AMap;
+
+    invoke-direct {v1, v0}, Lcom/amap/api/maps/AMap;-><init>(Lcom/autonavi/amap/mapcore/interfaces/IAMap;)V
+
+    iput-object v1, p0, Lcom/amap/api/maps/WearMapView;->aMap:Lcom/amap/api/maps/AMap;
+
+    :cond_1
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->aMap:Lcom/amap/api/maps/AMap;
+
+    return-object v0
+
+    :catchall_0
+    return-object v1
+.end method
+
+.method protected getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mapFragmentDelegate:Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    if-nez v0, :cond_0
+
+    if-nez v0, :cond_0
+
+    .line 118
+    new-instance v0, Lcom/amap/api/col/3sl/ac;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lcom/amap/api/col/3sl/ac;-><init>(I)V
+
+    iput-object v0, p0, Lcom/amap/api/maps/WearMapView;->mapFragmentDelegate:Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    :cond_0
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mapFragmentDelegate:Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    return-object v0
+.end method
+
+.method public loadWorldVectorMap(Z)V
+    .locals 1
+
+    .line 430
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->loadWorldVectorMap(Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    .line 432
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public final onCreate(Landroid/os/Bundle;)V
+    .locals 2
+
+    .line 156
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-interface {v0, v1, v1, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/amap/api/maps/WearMapView;->mMapView:Landroid/view/View;
+
+    .line 158
+    new-instance p1, Landroid/view/ViewGroup$LayoutParams;
+
+    const/4 v0, -0x1
+
+    invoke-direct {p1, v0, v0}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mMapView:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    .line 162
+    invoke-virtual {p0, v0, v1, p1}, Lcom/amap/api/maps/WearMapView;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    .line 164
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public final onDestroy()V
+    .locals 1
+
+    .line 201
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    .line 202
+    invoke-interface {v0}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->onDestroy()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    .line 205
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public onDismiss()V
+    .locals 0
+
+    .line 383
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->removeAllViews()V
+
+    return-void
+.end method
+
+.method public onEnterAmbient(Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 390
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->onResume()V
+
+    return-void
+.end method
+
+.method public onExitAmbient()V
+    .locals 0
+
+    .line 397
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->onPause()V
+
+    return-void
+.end method
+
+.method protected onLayout(ZIIII)V
+    .locals 2
+
+    .line 331
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getChildCount()I
+
+    move-result p1
+
+    const/4 p2, 0x0
+
+    const/4 p3, 0x0
+
+    :goto_0
+    if-ge p3, p1, :cond_2
+
+    .line 336
+    invoke-virtual {p0, p3}, Lcom/amap/api/maps/WearMapView;->getChildAt(I)Landroid/view/View;
+
+    move-result-object p5
+
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mMapView:Landroid/view/View;
+
+    if-ne p5, v0, :cond_0
+
+    .line 339
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getWidth()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getHeight()I
+
+    move-result v1
+
+    invoke-virtual {p5, p2, p2, v0, v1}, Landroid/view/View;->layout(IIII)V
+
+    goto :goto_1
+
+    :cond_0
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    if-ne p5, v0, :cond_1
+
+    .line 341
+    invoke-static {v0}, Lcom/amap/api/maps/WearMapView;->a(Landroid/view/View;)V
+
+    iget-object p5, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    .line 342
+    invoke-virtual {p5}, Lcom/amap/api/maps/SwipeDismissView;->getMeasuredWidth()I
+
+    move-result p5
+
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    .line 345
+    invoke-virtual {v0, p2, p2, p5, p4}, Lcom/amap/api/maps/SwipeDismissView;->layout(IIII)V
+
+    :cond_1
+    :goto_1
+    add-int/lit8 p3, p3, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method
+
+.method public final onLowMemory()V
+    .locals 1
+
+    .line 217
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->onLowMemory()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    .line 219
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method protected onMeasure(II)V
+    .locals 5
+
+    .line 304
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getChildCount()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v0, :cond_1
+
+    .line 307
+    invoke-virtual {p0, v1}, Lcom/amap/api/maps/WearMapView;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v2
+
+    .line 308
+    instance-of v3, v2, Lcom/amap/api/maps/SwipeDismissView;
+
+    if-eqz v3, :cond_0
+
+    .line 309
+    move-object v3, v2
+
+    check-cast v3, Lcom/amap/api/maps/SwipeDismissView;
+
+    .line 310
+    invoke-virtual {v3}, Lcom/amap/api/maps/SwipeDismissView;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v4
+
+    iget v4, v4, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    invoke-virtual {v3}, Lcom/amap/api/maps/SwipeDismissView;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v3
+
+    iget v3, v3, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    invoke-virtual {v2, v4, v3}, Landroid/view/View;->measure(II)V
+
+    goto :goto_1
+
+    .line 312
+    :cond_0
+    invoke-virtual {v2, p1, p2}, Landroid/view/View;->measure(II)V
+
+    :goto_1
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    .line 317
+    :cond_1
+    invoke-super {p0, p1, p2}, Landroid/view/ViewGroup;->onMeasure(II)V
+
+    return-void
+.end method
+
+.method public final onPause()V
+    .locals 1
+
+    .line 188
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->onPause()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    .line 190
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public final onResume()V
+    .locals 1
+
+    .line 175
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->onResume()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    .line 177
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public final onSaveInstanceState(Landroid/os/Bundle;)V
+    .locals 1
+
+    .line 230
+    :try_start_0
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->onSaveInstanceState(Landroid/os/Bundle;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    .line 232
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method
+
+.method public setLayerType(ILandroid/graphics/Paint;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public setOnDismissCallbackListener(Lcom/amap/api/maps/WearMapView$OnDismissCallback;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/amap/api/maps/WearMapView;->mSwipeDismissView:Lcom/amap/api/maps/SwipeDismissView;
+
+    if-eqz v0, :cond_0
+
+    .line 292
+    invoke-virtual {v0, p1}, Lcom/amap/api/maps/SwipeDismissView;->setCallback(Lcom/amap/api/maps/WearMapView$OnDismissCallback;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setVisibility(I)V
+    .locals 1
+
+    .line 254
+    invoke-super {p0, p1}, Landroid/view/ViewGroup;->setVisibility(I)V
+
+    .line 255
+    invoke-virtual {p0}, Lcom/amap/api/maps/WearMapView;->getMapFragmentDelegate()Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1}, Lcom/autonavi/amap/mapcore/interfaces/IMapFragmentDelegate;->setVisibility(I)V
+
+    return-void
+.end method

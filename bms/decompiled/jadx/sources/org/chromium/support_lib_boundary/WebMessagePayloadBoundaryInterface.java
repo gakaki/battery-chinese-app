@@ -1,0 +1,18 @@
+package org.chromium.support_lib_boundary;
+
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface WebMessagePayloadBoundaryInterface extends FeatureFlagHolderBoundaryInterface {
+
+    /* JADX INFO: loaded from: classes.dex */
+    @Retention(RetentionPolicy.SOURCE)
+    public @interface WebMessagePayloadType {
+        public static final int TYPE_STRING = 0;
+    }
+
+    String getAsString();
+
+    int getType();
+}

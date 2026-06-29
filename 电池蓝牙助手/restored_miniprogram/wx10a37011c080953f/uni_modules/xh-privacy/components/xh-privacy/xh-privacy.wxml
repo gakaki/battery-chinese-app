@@ -1,0 +1,10 @@
+<view wx:if="{{show_privacy}}" class="theme theme-{{theme}}" style="background:{{background}}">
+    <view class="theme-content">
+        <view class="title">{{title}}</view>
+        <view class="des">请阅读并同意<text class="link" bindtap="onOpenPrivacy">{{PrivacyName || '隐私保护指引'}}</text></view>
+        <view class="btns">
+            <button class="item reject btn-normal" bindtap="onExitPrivacy">拒绝</button>
+            <button class="item agree btn-normal" id="agree-btn" open-type="agreePrivacyAuthorization" style="background:{{color}}" bindagreeprivacyauthorization="onHandleAgree">同意</button>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,8 @@
+.login_bg{height:auto;width:100%}
+.info{-webkit-justify-content:center;justify-content:center;position:absolute;top:20%;width:100%}
+.account,.info{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.account{border-radius:20rpx;height:840rpx;width:652rpx}
+.account .h{-webkit-align-items:center;align-items:center;background:#f1f1f1;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row;height:92rpx;margin-top:62rpx;padding-left:20rpx;padding-right:20rpx;width:556rpx}
+.account .h .icon{height:46rpx;width:40rpx}
+.account .h .input{-webkit-flex:1;flex:1;height:92rpx;margin-left:20rpx}
+.commit{border-radius:35rpx;color:#fff;height:70rpx;margin-top:90rpx;width:380rpx}

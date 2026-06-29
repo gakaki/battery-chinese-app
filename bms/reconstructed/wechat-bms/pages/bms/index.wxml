@@ -1,0 +1,139 @@
+<view class="page">
+  <view class="topbar">
+    <view>
+      <view class="title">轻风BMS</view>
+      <view class="subtitle">{{statusLine}}</view>
+    </view>
+    <view class="status-pill {{isConnected ? 'status-on' : ''}}">{{isConnected ? '已连接' : '未连接'}}</view>
+  </view>
+
+  <view class="panel connection-panel">
+    <view class="device-block">
+      <view class="label">当前设备</view>
+      <view class="device-name">{{currentDeviceName || '未选择设备'}}</view>
+      <view class="muted small">服务 {{serviceId || '--'}} / 写入 {{writeCharacteristicId || '--'}}</view>
+    </view>
+    <view class="button-row">
+      <button class="primary" bindtap="handleScan" loading="{{isScanning}}">扫描设备</button>
+      <button class="secondary" bindtap="handlePollOnce" disabled="{{!isConnected}}">刷新数据</button>
+      <button class="danger" bindtap="handleDisconnect" disabled="{{!isConnected}}">断开</button>
+    </view>
+    <switch checked="{{autoPoll}}" bindchange="handleAutoPollChange" color="#1f8d69" /> <text class="switch-text">自动轮询</text>
+  </view>
+
+  <view class="soc-section">
+    <view class="soc-ring">
+      <view class="soc-value">{{telemetry.soc}}</view>
+      <view class="soc-unit">%</view>
+    </view>
+    <view class="soc-copy">
+      <view class="status-text">{{telemetry.statusText}}{{telemetry.restTime}}</view>
+      <view class="muted">更新时间 {{updateTime || '--'}}</view>
+    </view>
+  </view>
+
+  <view class="metric-grid">
+    <view class="metric">
+      <text class="metric-label">总电压</text>
+      <text class="metric-value">{{telemetry.voltage}} V</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">电流</text>
+      <text class="metric-value">{{telemetry.current}} A</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">剩余容量</text>
+      <text class="metric-value">{{telemetry.remainingAh}} Ah</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">当前容量</text>
+      <text class="metric-value">{{telemetry.currentCapacity}} Ah</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">设计容量</text>
+      <text class="metric-value">{{telemetry.designCapacity}} Ah</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">健康度</text>
+      <text class="metric-value">{{telemetry.healthPercent}} %</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">串数</text>
+      <text class="metric-value">{{telemetry.seriesCount}} S</text>
+    </view>
+    <view class="metric">
+      <text class="metric-label">蓝牙编号</text>
+      <text class="metric-value compact">{{btCode || '--'}}</text>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-head">
+      <text>累计与温度</text>
+    </view>
+    <view class="inline-grid">
+      <view><text class="muted">总充电</text><text>{{totalInput || '--'}} Ah</text></view>
+      <view><text class="muted">总放电</text><text>{{totalOutput || '--'}} Ah</text></view>
+      <view><text class="muted">内部温度</text><text>{{telemetry.temperatures.internal}} ℃</text></view>
+      <view><text class="muted">采样温度</text><text>{{telemetry.temperatures.sensor}} ℃</text></view>
+      <view><text class="muted">MOS 温度</text><text>{{telemetry.temperatures.mos}} ℃</text></view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-head">
+      <text>单体电压</text>
+      <text class="muted">最高 {{telemetry.maxVoltage}}V #{{telemetry.maxVoltageCell}} / 最低 {{telemetry.minVoltage}}V #{{telemetry.minVoltageCell}} / 压差 {{telemetry.spreadVoltage}}V</text>
+    </view>
+    <view class="cell-grid">
+      <view class="cell {{item.level}}" wx:for="{{cells}}" wx:key="index">
+        <text class="cell-index">#{{item.index}}</text>
+        <text class="cell-voltage">{{item.value}}V</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-head">
+      <text>保护参数</text>
+      <text class="muted">来自 0x83 设置包</text>
+    </view>
+    <view class="inline-grid">
+      <view><text class="muted">单体过压</text><text>{{settings.cellOverVoltage || '--'}} mV</text></view>
+      <view><text class="muted">过压恢复</text><text>{{settings.cellOverVoltageRecovery || '--'}} mV</text></view>
+      <view><text class="muted">过压延时</text><text>{{settings.cellOverVoltageDelay || '--'}} s</text></view>
+      <view><text class="muted">单体欠压</text><text>{{settings.cellUnderVoltage || '--'}} mV</text></view>
+      <view><text class="muted">欠压恢复</text><text>{{settings.cellUnderVoltageRecovery || '--'}} mV</text></view>
+      <view><text class="muted">欠压延时</text><text>{{settings.cellUnderVoltageDelay || '--'}} s</text></view>
+      <view><text class="muted">充电过流</text><text>{{settings.chargeOverCurrent || '--'}} A</text></view>
+      <view><text class="muted">放电过流</text><text>{{settings.dischargeOverCurrent || '--'}} A</text></view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-head">
+      <text>告警</text>
+      <text class="muted">{{alarms.length}} 项</text>
+    </view>
+    <view wx:if="{{alarms.length === 0}}" class="empty">暂无告警</view>
+    <view wx:else class="alarm-list">
+      <view class="alarm" wx:for="{{alarms}}" wx:key="*this">{{item}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{showDeviceModal}}" class="modal-mask" bindtap="handleCloseModal">
+    <view class="modal" catchtap="noop">
+      <view class="modal-head">
+        <text>选择蓝牙设备</text>
+        <button class="icon-button" bindtap="handleCloseModal">×</button>
+      </view>
+      <view wx:if="{{devices.length === 0}}" class="empty">正在搜索有名称的设备...</view>
+      <scroll-view wx:else scroll-y class="device-list">
+        <view class="device-item" wx:for="{{devices}}" wx:key="deviceId" data-index="{{index}}" bindtap="handleSelectDevice">
+          <view class="device-title">{{item.displayName}}</view>
+          <view class="muted small">{{item.deviceId}} RSSI {{item.RSSI || '--'}}</view>
+        </view>
+      </scroll-view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mtxny.ibms.widget.DispatchLinearLayout android:orientation="vertical" android:id="@id/mainRoot" android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="match_parent" android:layout_height="24.0dp" />
+    <RelativeLayout android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <RelativeLayout android:id="@id/text_16_2" android:background="@drawable/shape3_6" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginLeft="10.0dp" android:layout_toLeftOf="@id/image_reseach" android:layout_centerVertical="true">
+            <EditText android:textSize="15.0sp" android:textColor="#ff333333" android:id="@id/etSearch" android:background="@null" android:paddingLeft="10.0dp" android:layout_width="wrap_content" android:layout_height="30.0dp" android:hint="@string/search_deviceno_ttid" android:singleLine="true" android:layout_toLeftOf="@id/ivScan" android:layout_alignParentLeft="true" android:imeOptions="actionSearch" />
+            <ImageView android:layout_gravity="center" android:id="@id/ivScan" android:layout_width="18.0dp" android:layout_height="16.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/new_icon_list_scan" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <ImageView android:layout_gravity="center" android:id="@id/ivAlarmDel" android:visibility="gone" android:layout_width="18.0dp" android:layout_height="16.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:src="@drawable/icon_list_delete" android:layout_toLeftOf="@id/ivScan" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/image_reseach" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/new_icon_line_search" android:layout_toLeftOf="@id/image_reseach_setup" android:layout_centerVertical="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/image_reseach_setup" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginLeft="5.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/new_icon_list_setting" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <RelativeLayout android:id="@id/rlAlertDetail" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <FrameLayout android:layout_gravity="center" android:id="@id/flBack" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true">
+                <ImageView android:layout_gravity="center" android:id="@id/back8" android:layout_width="9.0dp" android:layout_height="15.0dp" android:src="@drawable/new_icon_home_buy_back" />
+            </FrameLayout>
+            <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alert_detail" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View android:background="@color/textColorGrayF0F0F0" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:progressDrawable="@drawable/progressbar_bg" android:minHeight="1.0dp" style="?android:progressBarStyleHorizontal" />
+    <RelativeLayout android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.mtxny.ibms.widget.DispatchLinearLayout>

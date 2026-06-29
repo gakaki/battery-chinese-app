@@ -1,0 +1,9 @@
+package com.aliyun.ams.emas.push;
+
+import android.content.Context;
+
+/* JADX INFO: compiled from: Taobao */
+/* JADX INFO: loaded from: classes.dex */
+public interface IReportPushArrive {
+    void reportPushArrive(Context context, String str, int i);
+}

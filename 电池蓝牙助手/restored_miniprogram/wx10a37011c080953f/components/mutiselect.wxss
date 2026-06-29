@@ -1,0 +1,6 @@
+.mu-close{font-size:40rpx;padding:10rpx;position:absolute;right:20rpx;top:0rpx}
+.mu-btn{height:80rpx;margin-bottom:20rpx;margin-top:20rpx;width:80%}
+.mu-title{height:100rpx;-webkit-justify-content:center;justify-content:center;position:relative}
+.mu-item,.mu-title{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row}
+.mu-item{width:100%}
+.mu-item .mu-item-name{text-align:start}

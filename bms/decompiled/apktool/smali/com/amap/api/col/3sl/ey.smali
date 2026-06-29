@@ -1,0 +1,990 @@
+.class public final Lcom/amap/api/col/3sl/ey;
+.super Ljava/lang/Object;
+.source "OfflineChild.java"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field private a:I
+
+.field private b:Landroid/content/Context;
+
+.field private c:Landroid/widget/TextView;
+
+.field private d:Landroid/widget/TextView;
+
+.field private e:Landroid/widget/ImageView;
+
+.field private f:Landroid/widget/TextView;
+
+.field private g:Lcom/amap/api/maps/offlinemap/OfflineMapManager;
+
+.field private h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+.field private i:Z
+
+.field private j:Landroid/os/Handler;
+
+.field private k:Landroid/view/View;
+
+.field private l:Lcom/amap/api/maps/offlinemap/DownloadProgressView;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Lcom/amap/api/maps/offlinemap/OfflineMapManager;)V
+    .locals 1
+
+    .line 131
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/amap/api/col/3sl/ey;->a:I
+
+    iput-boolean v0, p0, Lcom/amap/api/col/3sl/ey;->i:Z
+
+    .line 60
+    new-instance v0, Lcom/amap/api/col/3sl/ey$1;
+
+    invoke-direct {v0, p0}, Lcom/amap/api/col/3sl/ey$1;-><init>(Lcom/amap/api/col/3sl/ey;)V
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->j:Landroid/os/Handler;
+
+    iput-object p1, p0, Lcom/amap/api/col/3sl/ey;->b:Landroid/content/Context;
+
+    .line 133
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->b()V
+
+    iput-object p2, p0, Lcom/amap/api/col/3sl/ey;->g:Lcom/amap/api/maps/offlinemap/OfflineMapManager;
+
+    return-void
+.end method
+
+.method private a(II)V
+    .locals 5
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/amap/api/col/3sl/ey;->a:I
+
+    const/4 v1, 0x3
+
+    const/16 v2, 0x8
+
+    const/4 v3, 0x2
+
+    if-ne v0, v3, :cond_0
+
+    if-le p2, v1, :cond_0
+
+    const/16 v0, 0x64
+
+    if-ge p2, v0, :cond_0
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->l:Lcom/amap/api/maps/offlinemap/DownloadProgressView;
+
+    const/4 v4, 0x0
+
+    .line 80
+    invoke-virtual {v0, v4}, Lcom/amap/api/maps/offlinemap/DownloadProgressView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->l:Lcom/amap/api/maps/offlinemap/DownloadProgressView;
+
+    .line 81
+    invoke-virtual {v0, p2}, Lcom/amap/api/maps/offlinemap/DownloadProgressView;->setProgress(I)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p2, p0, Lcom/amap/api/col/3sl/ey;->l:Lcom/amap/api/maps/offlinemap/DownloadProgressView;
+
+    .line 83
+    invoke-virtual {p2, v2}, Lcom/amap/api/maps/offlinemap/DownloadProgressView;->setVisibility(I)V
+
+    :goto_0
+    const/4 p2, -0x1
+
+    if-eq p1, p2, :cond_9
+
+    const/4 p2, 0x1
+
+    if-eqz p1, :cond_7
+
+    if-eq p1, p2, :cond_6
+
+    if-eq p1, v3, :cond_5
+
+    if-eq p1, v1, :cond_4
+
+    const/4 p2, 0x4
+
+    if-eq p1, p2, :cond_3
+
+    const/4 p2, 0x6
+
+    if-eq p1, p2, :cond_2
+
+    const/4 p2, 0x7
+
+    if-eq p1, p2, :cond_1
+
+    packed-switch p1, :pswitch_data_0
+
+    goto :goto_1
+
+    .line 119
+    :pswitch_0
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->f()V
+
+    return-void
+
+    .line 123
+    :cond_1
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->d()V
+
+    :goto_1
+    return-void
+
+    .line 113
+    :cond_2
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->c()V
+
+    return-void
+
+    .line 101
+    :cond_3
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->h()V
+
+    return-void
+
+    .line 96
+    :cond_4
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->g()V
+
+    return-void
+
+    .line 110
+    :cond_5
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->e()V
+
+    return-void
+
+    .line 104
+    :cond_6
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->i()V
+
+    return-void
+
+    :cond_7
+    iget p1, p0, Lcom/amap/api/col/3sl/ey;->a:I
+
+    if-ne p1, p2, :cond_8
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    .line 88
+    invoke-virtual {p1, v2}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string p2, "\u4e0b\u8f7d\u4e2d"
+
+    .line 89
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string p2, "#4287ff"
+
+    .line 90
+    invoke-static {p2}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+
+    .line 92
+    :cond_8
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->j()V
+
+    return-void
+
+    .line 107
+    :cond_9
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->f()V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x65
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method static synthetic a(Lcom/amap/api/col/3sl/ey;II)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 31
+    invoke-direct {p0, p1, p2}, Lcom/amap/api/col/3sl/ey;->a(II)V
+
+    return-void
+.end method
+
+.method private b()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->b:Landroid/content/Context;
+
+    const v1, 0x7f030002
+
+    .line 156
+    invoke-static {v0, v1}, Lcom/amap/api/col/3sl/fc;->a(Landroid/content/Context;I)Landroid/view/View;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->k:Landroid/view/View;
+
+    const v1, 0x7f070010
+
+    .line 157
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/amap/api/maps/offlinemap/DownloadProgressView;
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->l:Lcom/amap/api/maps/offlinemap/DownloadProgressView;
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->k:Landroid/view/View;
+
+    const v1, 0x7f07000b
+
+    .line 158
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->c:Landroid/widget/TextView;
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->k:Landroid/view/View;
+
+    const v1, 0x7f07000f
+
+    .line 160
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->d:Landroid/widget/TextView;
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->k:Landroid/view/View;
+
+    const v1, 0x7f07000e
+
+    .line 162
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/ImageView;
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->k:Landroid/view/View;
+
+    const v1, 0x7f07000d
+
+    .line 164
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    iput-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    .line 165
+    invoke-virtual {v0, p0}, Landroid/widget/ImageView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method
+
+.method private b(II)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    if-eqz v0, :cond_0
+
+    .line 190
+    invoke-virtual {v0, p1}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->setState(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    .line 191
+    invoke-virtual {v0, p2}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->setCompleteCode(I)V
+
+    .line 193
+    :cond_0
+    new-instance v0, Landroid/os/Message;
+
+    invoke-direct {v0}, Landroid/os/Message;-><init>()V
+
+    .line 194
+    iput p1, v0, Landroid/os/Message;->arg1:I
+
+    .line 195
+    iput p2, v0, Landroid/os/Message;->arg2:I
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->j:Landroid/os/Handler;
+
+    .line 196
+    invoke-virtual {p1, v0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+
+    return-void
+.end method
+
+.method private c()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/16 v1, 0x8
+
+    .line 204
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const/4 v1, 0x0
+
+    .line 205
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const v1, 0x7f020002
+
+    .line 206
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    return-void
+.end method
+
+.method private d()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    .line 213
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    .line 214
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const v1, 0x7f020002
+
+    .line 215
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "\u5df2\u4e0b\u8f7d-\u6709\u66f4\u65b0"
+
+    .line 216
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private e()V
+    .locals 6
+
+    iget v0, p0, Lcom/amap/api/col/3sl/ey;->a:I
+
+    const/4 v1, 0x1
+
+    const-string v2, "\u7b49\u5f85\u4e2d"
+
+    const-string v3, "#4287ff"
+
+    const/16 v4, 0x8
+
+    const/4 v5, 0x0
+
+    if-ne v0, v1, :cond_0
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    .line 226
+    invoke-virtual {v0, v4}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    .line 227
+    invoke-virtual {v0, v5}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    .line 228
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    .line 229
+    invoke-static {v3}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    .line 231
+    invoke-virtual {v0, v5}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    .line 232
+    invoke-virtual {v0, v4}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    .line 233
+    invoke-static {v3}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    .line 234
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private f()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    .line 242
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const/16 v1, 0x8
+
+    .line 243
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/high16 v1, -0x10000
+
+    .line 244
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "\u4e0b\u8f7d\u51fa\u73b0\u5f02\u5e38"
+
+    .line 245
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private g()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    .line 255
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const/16 v1, 0x8
+
+    .line 256
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const v1, -0x777778
+
+    .line 257
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "\u6682\u505c"
+
+    .line 258
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method private h()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    .line 266
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const/16 v1, 0x8
+
+    .line 267
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "\u5df2\u4e0b\u8f7d"
+
+    .line 268
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "#898989"
+
+    .line 270
+    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+.end method
+
+.method private i()V
+    .locals 2
+
+    iget v0, p0, Lcom/amap/api/col/3sl/ey;->a:I
+
+    const/4 v1, 0x1
+
+    if-ne v0, v1, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    .line 280
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const/16 v1, 0x8
+
+    .line 281
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "\u89e3\u538b\u4e2d"
+
+    .line 282
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "#898989"
+
+    .line 283
+    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+.end method
+
+.method private j()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    .line 295
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "\u4e0b\u8f7d\u4e2d"
+
+    .line 296
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->e:Landroid/widget/ImageView;
+
+    const/16 v1, 0x8
+
+    .line 297
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->f:Landroid/widget/TextView;
+
+    const-string v1, "#4287ff"
+
+    .line 298
+    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
+.end method
+
+.method private declared-synchronized k()V
+    .locals 1
+
+    monitor-enter p0
+
+    :try_start_0
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->g:Lcom/amap/api/maps/offlinemap/OfflineMapManager;
+
+    .line 302
+    invoke-virtual {v0}, Lcom/amap/api/maps/offlinemap/OfflineMapManager;->pause()V
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->g:Lcom/amap/api/maps/offlinemap/OfflineMapManager;
+
+    .line 304
+    invoke-virtual {v0}, Lcom/amap/api/maps/offlinemap/OfflineMapManager;->restart()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 305
+    monitor-exit p0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    monitor-exit p0
+
+    throw v0
+.end method
+
+.method private declared-synchronized l()Z
+    .locals 3
+
+    monitor-enter p0
+
+    :try_start_0
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->g:Lcom/amap/api/maps/offlinemap/OfflineMapManager;
+
+    iget-object v1, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    .line 312
+    invoke-virtual {v1}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getCity()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/amap/api/maps/offlinemap/OfflineMapManager;->downloadByCityName(Ljava/lang/String;)V
+    :try_end_0
+    .catch Lcom/amap/api/maps/AMapException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 313
+    monitor-exit p0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :catchall_0
+    move-exception v0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v0
+
+    .line 316
+    :try_start_1
+    invoke-virtual {v0}, Lcom/amap/api/maps/AMapException;->printStackTrace()V
+
+    iget-object v1, p0, Lcom/amap/api/col/3sl/ey;->b:Landroid/content/Context;
+
+    .line 318
+    invoke-virtual {v0}, Lcom/amap/api/maps/AMapException;->getErrorMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v2, 0x0
+
+    invoke-static {v1, v0, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 319
+    monitor-exit p0
+
+    return v2
+
+    :goto_0
+    monitor-exit p0
+
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final a()Landroid/view/View;
+    .locals 1
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->k:Landroid/view/View;
+
+    return-object v0
+.end method
+
+.method public final a(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/amap/api/col/3sl/ey;->a:I
+
+    return-void
+.end method
+
+.method public final a(Lcom/amap/api/maps/offlinemap/OfflineMapCity;)V
+    .locals 4
+
+    if-eqz p1, :cond_0
+
+    iput-object p1, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->c:Landroid/widget/TextView;
+
+    .line 171
+    invoke-virtual {p1}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getCity()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    .line 172
+    invoke-virtual {p1}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getSize()J
+
+    move-result-wide v0
+
+    long-to-double v0, v0
+
+    const-wide/high16 v2, 0x4090000000000000L    # 1024.0
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->isNaN(D)Z
+
+    div-double/2addr v0, v2
+
+    div-double/2addr v0, v2
+
+    const-wide/high16 v2, 0x4059000000000000L    # 100.0
+
+    mul-double v0, v0, v2
+
+    double-to-int p1, v0
+
+    int-to-double v0, p1
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->isNaN(D)Z
+
+    div-double/2addr v0, v2
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->d:Landroid/widget/TextView;
+
+    .line 173
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(D)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " M"
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    .line 175
+    invoke-virtual {p1}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getState()I
+
+    move-result p1
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    invoke-virtual {v0}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getcompleteCode()I
+
+    move-result v0
+
+    invoke-direct {p0, p1, v0}, Lcom/amap/api/col/3sl/ey;->b(II)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
+
+    :try_start_0
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->b:Landroid/content/Context;
+
+    .line 326
+    invoke-static {p1}, Lcom/amap/api/col/3sl/dy;->d(Landroid/content/Context;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->b:Landroid/content/Context;
+
+    const-string v0, "\u65e0\u7f51\u7edc\u8fde\u63a5"
+
+    const/4 v1, 0x0
+
+    .line 327
+    invoke-static {p1, v0, v1}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/widget/Toast;->show()V
+
+    return-void
+
+    :cond_0
+    iget-object p1, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    if-eqz p1, :cond_4
+
+    .line 333
+    invoke-virtual {p1}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getState()I
+
+    move-result p1
+
+    iget-object v0, p0, Lcom/amap/api/col/3sl/ey;->h:Lcom/amap/api/maps/offlinemap/OfflineMapCity;
+
+    .line 334
+    invoke-virtual {v0}, Lcom/amap/api/maps/offlinemap/OfflineMapCity;->getcompleteCode()I
+
+    if-eqz p1, :cond_3
+
+    const/4 v0, 0x1
+
+    if-eq p1, v0, :cond_2
+
+    const/4 v0, 0x4
+
+    if-eq p1, v0, :cond_2
+
+    .line 350
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->l()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    .line 351
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->e()V
+
+    return-void
+
+    .line 353
+    :cond_1
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->f()V
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+
+    .line 341
+    :cond_3
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->k()V
+
+    .line 343
+    invoke-direct {p0}, Lcom/amap/api/col/3sl/ey;->g()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_4
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 368
+    invoke-virtual {p1}, Ljava/lang/Exception;->printStackTrace()V
+
+    return-void
+.end method

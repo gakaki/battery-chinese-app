@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@color/transparent"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textSize="11sp"
+        android:textColor="@color/white"
+        android:id="@+id/tvText"
+        android:background="@drawable/radian_bg_transparency"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/device_name"
+        android:lineSpacingExtra="4dp"/>
+    <View
+        android:background="@drawable/triangle_down"
+        android:layout_width="18dp"
+        android:layout_height="18dp"/>
+</LinearLayout>

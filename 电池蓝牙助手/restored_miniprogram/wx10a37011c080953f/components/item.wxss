@@ -1,0 +1,6 @@
+.item{background:#4fc3fd;color:#fff;min-height:90rpx;padding-left:20rpx;padding-right:20rpx}
+.item,.item .h{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row}
+.item .h{-webkit-flex:1;flex:1}
+.item .h .cusline{height:45rpx;width:20rpx}
+.item .h .l{-webkit-flex:1;flex:1;margin-right:5rpx;text-align:end}
+.item .h .r{-webkit-flex:1;flex:1;margin-left:5rpx}

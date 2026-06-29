@@ -1,0 +1,58 @@
+{
+  "entryPagePath": "pages/index/index.html",
+  "pages": [
+    "pages/index/index",
+    "pages/index/device",
+    "pages/index/record",
+    "pages/login/login",
+    "pages/index/report"
+  ],
+  "page": {
+    "pages/index/index.html": {
+      "window": {
+        "navigationBarTextStyle": "black",
+        "enablePullDownRefresh": true
+      }
+    },
+    "pages/index/device.html": {
+      "window": {
+        "navigationBarTextStyle": "black",
+        "enablePullDownRefresh": true
+      }
+    },
+    "pages/index/record.html": {
+      "window": {
+        "navigationBarTextStyle": "black"
+      }
+    },
+    "pages/login/login.html": {
+      "window": {
+        "navigationBarTextStyle": "black"
+      }
+    },
+    "pages/index/report.html": {
+      "window": {
+        "navigationBarTextStyle": "black"
+      }
+    }
+  },
+  "global": {
+    "window": {
+      "navigationBarTextStyle": "white",
+      "navigationBarTitleText": "uni-app",
+      "navigationBarBackgroundColor": "#FFF",
+      "backgroundTextStyle": "light",
+      "backgroundColor": "#ffffff",
+      "navigationStyle": "custom"
+    }
+  },
+  "renderer": {
+    "allUsed": ["webview"],
+    "default": "webview"
+  },
+  "__usePrivacyCheck__": true,
+  "componentFramework": {
+    "allUsed": ["exparser"],
+    "default": "exparser"
+  }
+}

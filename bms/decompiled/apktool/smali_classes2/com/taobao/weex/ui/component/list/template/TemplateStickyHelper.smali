@@ -1,0 +1,894 @@
+.class public Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field private mStickyTypes:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+.field private stickyHolderCache:Landroidx/collection/ArrayMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/collection/ArrayMap<",
+            "Ljava/lang/Integer;",
+            "Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private stickyPositions:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    new-instance p1, Landroidx/collection/ArrayMap;
+
+    invoke-direct {p1}, Landroidx/collection/ArrayMap;-><init>()V
+
+    iput-object p1, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyHolderCache:Landroidx/collection/ArrayMap;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    const/16 v0, 0x8
+
+    invoke-direct {p1, v0}, Ljava/util/ArrayList;-><init>(I)V
+
+    iput-object p1, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->mStickyTypes:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getStickyPositions()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    :cond_0
+    iget-object v0, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public getStickyTypes()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->mStickyTypes:Ljava/util/List;
+
+    return-object v0
+.end method
+
+.method public onBeforeScroll(II)V
+    .locals 12
+
+    iget-object p1, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    if-eqz p1, :cond_24
+
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    goto/16 :goto_a
+
+    :cond_0
+    iget-object p1, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+    invoke-virtual {p1}, Lcom/taobao/weex/ui/component/WXComponent;->getHostView()Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/taobao/weex/ui/view/refresh/wrapper/BounceRecyclerView;
+
+    iget-object p2, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+    invoke-virtual {p2}, Lcom/taobao/weex/ui/component/WXComponent;->getHostView()Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Lcom/taobao/weex/ui/view/refresh/wrapper/BounceRecyclerView;
+
+    invoke-virtual {p2}, Lcom/taobao/weex/ui/view/refresh/wrapper/BaseBounceView;->getInnerView()Landroid/view/View;
+
+    move-result-object p2
+
+    check-cast p2, Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    const/4 v2, -0x1
+
+    const/4 v3, 0x0
+
+    if-eqz v1, :cond_1
+
+    check-cast v0, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstVisibleItemPosition()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastVisibleItemPosition()I
+
+    move-result v0
+
+    goto :goto_0
+
+    :cond_1
+    instance-of v1, v0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;
+
+    if-eqz v1, :cond_2
+
+    const/4 v1, 0x3
+
+    new-array v1, v1, [I
+
+    check-cast v0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->findFirstVisibleItemPositions([I)[I
+
+    move-result-object v4
+
+    aget v4, v4, v3
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/StaggeredGridLayoutManager;->findLastVisibleItemPositions([I)[I
+
+    move-result-object v0
+
+    aget v0, v0, v3
+
+    move v1, v4
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v0, -0x1
+
+    const/4 v1, -0x1
+
+    :goto_0
+    if-gez v1, :cond_3
+
+    return-void
+
+    :cond_3
+    invoke-virtual {p2, v1}, Landroidx/recyclerview/widget/RecyclerView;->findViewHolderForAdapterPosition(I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-nez v4, :cond_4
+
+    return-void
+
+    :cond_4
+    iget-object v5, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    const/4 v6, -0x1
+
+    :goto_1
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_6
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Ljava/lang/Integer;
+
+    if-nez v7, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    invoke-virtual {v7}, Ljava/lang/Integer;->intValue()I
+
+    move-result v8
+
+    if-gt v8, v1, :cond_6
+
+    invoke-virtual {v7}, Ljava/lang/Integer;->intValue()I
+
+    move-result v7
+
+    invoke-static {v6, v7}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    goto :goto_1
+
+    :cond_6
+    const-string v5, "unsticky"
+
+    const/4 v7, 0x0
+
+    if-gez v6, :cond_c
+
+    invoke-virtual {p1}, Landroid/widget/FrameLayout;->getChildCount()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, -0x1
+
+    invoke-virtual {p1, v0}, Landroid/widget/FrameLayout;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v1, v1, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-eqz v1, :cond_7
+
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    iget-object v1, v0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p1, v1}, Lcom/taobao/weex/ui/view/refresh/wrapper/BaseBounceView;->removeView(Landroid/view/View;)V
+
+    iget-object p1, v0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p1, v7}, Landroid/view/View;->setTranslationY(F)V
+
+    invoke-virtual {v0}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {v0}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/taobao/weex/ui/component/basic/WXBasicComponent;->getEvents()Lcom/taobao/weex/dom/WXEvent;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v5}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {v0}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v5}, Lcom/taobao/weex/ui/component/WXComponent;->fireEvent(Ljava/lang/String;)V
+
+    :cond_7
+    const/4 p1, 0x0
+
+    :goto_2
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getChildCount()I
+
+    move-result v0
+
+    if-ge p1, v0, :cond_b
+
+    invoke-virtual {p2, p1}, Landroidx/recyclerview/widget/RecyclerView;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v0
+
+    invoke-virtual {p2, v0}, Landroidx/recyclerview/widget/RecyclerView;->getChildViewHolder(Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-nez v1, :cond_8
+
+    goto :goto_3
+
+    :cond_8
+    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->getAdapterPosition()I
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-interface {v2, v1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_9
+
+    goto :goto_3
+
+    :cond_9
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v1
+
+    if-eqz v1, :cond_a
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_a
+    :goto_3
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_2
+
+    :cond_b
+    return-void
+
+    :cond_c
+    invoke-virtual {p1}, Landroid/widget/FrameLayout;->getChildCount()I
+
+    move-result v8
+
+    add-int/lit8 v8, v8, -0x1
+
+    invoke-virtual {p1, v8}, Landroid/widget/FrameLayout;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v9
+
+    instance-of v9, v9, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-eqz v9, :cond_d
+
+    invoke-virtual {v8}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    invoke-virtual {v9}, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;->getHolderPosition()I
+
+    move-result v9
+
+    if-eq v9, v6, :cond_12
+
+    :cond_d
+    invoke-virtual {v8}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v9
+
+    instance-of v9, v9, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-eqz v9, :cond_e
+
+    invoke-virtual {v8}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    invoke-virtual {v9}, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;->getHolderPosition()I
+
+    move-result v9
+
+    if-eq v9, v6, :cond_e
+
+    invoke-virtual {v8}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    iget-object v9, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p1, v9}, Lcom/taobao/weex/ui/view/refresh/wrapper/BaseBounceView;->removeView(Landroid/view/View;)V
+
+    iget-object v9, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v9, v7}, Landroid/view/View;->setTranslationY(F)V
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_e
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Lcom/taobao/weex/ui/component/basic/WXBasicComponent;->getEvents()Lcom/taobao/weex/dom/WXEvent;
+
+    move-result-object v9
+
+    invoke-virtual {v9, v5}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_e
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v5}, Lcom/taobao/weex/ui/component/WXComponent;->fireEvent(Ljava/lang/String;)V
+
+    :cond_e
+    iget-object v5, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+    invoke-virtual {v5, v6}, Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;->getItemViewType(I)I
+
+    move-result v5
+
+    iget-object v8, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyHolderCache:Landroidx/collection/ArrayMap;
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v9
+
+    invoke-virtual {v8, v9}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-nez v8, :cond_f
+
+    iget-object v8, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+    invoke-virtual {v8, p2, v5}, Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;->onCreateViewHolder(Landroid/view/ViewGroup;I)Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    move-result-object v8
+
+    iget-object v9, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyHolderCache:Landroidx/collection/ArrayMap;
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    invoke-virtual {v9, v5, v8}, Landroidx/collection/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_f
+    iget-object v5, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->recyclerTemplateList:Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;
+
+    invoke-virtual {v5, v8, v6}, Lcom/taobao/weex/ui/component/list/template/WXRecyclerTemplateList;->onBindViewHolder(Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;I)V
+
+    iget-object v5, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v5, v7}, Landroid/view/View;->setTranslationY(F)V
+
+    iget-object v5, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v5, v8}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    new-instance v5, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/4 v6, -0x2
+
+    invoke-direct {v5, v2, v6}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/taobao/weex/ui/component/WXComponent;->clearPreLayout()V
+
+    iget-object v2, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_10
+
+    iget-object v2, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/view/ViewGroup;
+
+    iget-object v6, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2, v6}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    :cond_10
+    iget-object v2, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p1, v2, v5}, Landroid/widget/FrameLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object p1
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v2
+
+    invoke-virtual {p1, v2}, Lcom/taobao/weex/ui/component/WXComponent;->setLayout(Lcom/taobao/weex/ui/component/WXComponent;)V
+
+    iget-object p1, v8, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_11
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/taobao/weex/ui/component/basic/WXBasicComponent;->getEvents()Lcom/taobao/weex/dom/WXEvent;
+
+    move-result-object v2
+
+    const-string v5, "sticky"
+
+    invoke-virtual {v2, v5}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_11
+
+    invoke-virtual {v8}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v5}, Lcom/taobao/weex/ui/component/WXComponent;->fireEvent(Ljava/lang/String;)V
+
+    :cond_11
+    move-object v8, p1
+
+    :cond_12
+    invoke-virtual {v8}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    const/4 v2, 0x0
+
+    :goto_4
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getChildCount()I
+
+    move-result v5
+
+    const/4 v6, 0x4
+
+    if-ge v2, v5, :cond_17
+
+    invoke-virtual {p2, v2}, Landroidx/recyclerview/widget/RecyclerView;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v5
+
+    invoke-virtual {p2, v5}, Landroidx/recyclerview/widget/RecyclerView;->getChildViewHolder(Landroid/view/View;)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+
+    move-result-object v9
+
+    check-cast v9, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-nez v9, :cond_13
+
+    goto :goto_5
+
+    :cond_13
+    invoke-virtual {v9}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->getAdapterPosition()I
+
+    move-result v9
+
+    iget-object v10, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v11
+
+    invoke-interface {v10, v11}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v10
+
+    if-nez v10, :cond_14
+
+    goto :goto_5
+
+    :cond_14
+    invoke-virtual {p1}, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;->getHolderPosition()I
+
+    move-result v10
+
+    if-ne v9, v10, :cond_15
+
+    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
+
+    move-result v9
+
+    if-eq v9, v6, :cond_16
+
+    invoke-virtual {v5, v6}, Landroid/view/View;->setVisibility(I)V
+
+    goto :goto_5
+
+    :cond_15
+    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
+
+    move-result v6
+
+    if-eqz v6, :cond_16
+
+    invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_16
+    :goto_5
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_4
+
+    :cond_17
+    invoke-virtual {v4}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/taobao/weex/ui/component/WXComponent;->isSticky()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1c
+
+    iget-object v2, v4, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getY()F
+
+    move-result v2
+
+    cmpg-float v2, v2, v7
+
+    if-gez v2, :cond_1a
+
+    iget-object v2, v4, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    if-eq v2, v6, :cond_18
+
+    iget-object v2, v4, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2, v6}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_18
+    invoke-virtual {v8}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    if-eqz v2, :cond_19
+
+    invoke-virtual {v8, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_19
+    invoke-virtual {v8}, Landroid/view/View;->bringToFront()V
+
+    goto :goto_7
+
+    :cond_1a
+    iget-object v2, v4, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    if-eqz v2, :cond_1b
+
+    iget-object v2, v4, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1b
+    invoke-virtual {v8}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    const/16 v3, 0x8
+
+    if-eq v2, v3, :cond_1d
+
+    goto :goto_6
+
+    :cond_1c
+    invoke-virtual {v8}, Landroid/view/View;->getVisibility()I
+
+    move-result v2
+
+    if-eqz v2, :cond_1d
+
+    :goto_6
+    invoke-virtual {v8, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1d
+    :goto_7
+    add-int/lit8 v1, v1, 0x1
+
+    if-lez v0, :cond_1f
+
+    move v2, v1
+
+    :goto_8
+    if-gt v2, v0, :cond_1f
+
+    iget-object v3, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-interface {v3, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1e
+
+    move v1, v2
+
+    goto :goto_9
+
+    :cond_1e
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_8
+
+    :cond_1f
+    :goto_9
+    iget-object v0, p0, Lcom/taobao/weex/ui/component/list/template/TemplateStickyHelper;->stickyPositions:Ljava/util/List;
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-interface {v0, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_21
+
+    iget-object p2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p2}, Landroid/view/View;->getTranslationY()F
+
+    move-result p2
+
+    cmpg-float p2, p2, v7
+
+    if-gez p2, :cond_20
+
+    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p1, v7}, Landroid/view/View;->setTranslationY(F)V
+
+    :cond_20
+    return-void
+
+    :cond_21
+    invoke-virtual {p2, v1}, Landroidx/recyclerview/widget/RecyclerView;->findViewHolderForAdapterPosition(I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+
+    move-result-object p2
+
+    check-cast p2, Lcom/taobao/weex/ui/component/list/template/TemplateViewHolder;
+
+    if-eqz p2, :cond_24
+
+    invoke-virtual {p2}, Lcom/taobao/weex/ui/view/listview/adapter/ListBaseViewHolder;->getComponent()Lcom/taobao/weex/ui/component/WXComponent;
+
+    move-result-object v0
+
+    if-nez v0, :cond_22
+
+    goto :goto_a
+
+    :cond_22
+    iget-object p2, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p2}, Landroid/view/View;->getY()F
+
+    move-result p2
+
+    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    sub-float/2addr p2, v0
+
+    float-to-int p2, p2
+
+    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    if-gtz p2, :cond_23
+
+    int-to-float p2, p2
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setTranslationY(F)V
+
+    goto :goto_a
+
+    :cond_23
+    invoke-virtual {p1, v7}, Landroid/view/View;->setTranslationY(F)V
+
+    :cond_24
+    :goto_a
+    return-void
+.end method

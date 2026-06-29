@@ -1,0 +1,26 @@
+package com.alipay.android.phone.mrpc.core;
+
+import android.content.Context;
+import android.util.Log;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class s {
+    private static Boolean a;
+
+    public static final boolean a(Context context) {
+        Boolean bool = a;
+        if (bool != null) {
+            return bool.booleanValue();
+        }
+        try {
+            boolean z = (context.getPackageManager().getApplicationInfo(context.getPackageName(), 0).flags & 2) != 0;
+            Boolean boolValueOf = Boolean.valueOf(z);
+            a = boolValueOf;
+            boolValueOf.getClass();
+            return z;
+        } catch (Exception e) {
+            Log.e("MiscUtils", "", e);
+            return false;
+        }
+    }
+}

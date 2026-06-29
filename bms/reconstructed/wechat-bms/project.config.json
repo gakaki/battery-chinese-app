@@ -1,0 +1,19 @@
+{
+  "description": "Reconstructed WeChat Mini Program for uni-app BMS business logic",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "compileHotReLoad": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "latest",
+  "appid": "touristappid",
+  "projectname": "wechat-bms",
+  "condition": {}
+}

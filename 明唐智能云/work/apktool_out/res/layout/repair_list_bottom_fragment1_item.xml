@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/item" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="20.0dp">
+            <ImageView android:id="@id/ivIcon" android:layout_width="7.0dp" android:layout_height="14.0dp" android:src="@drawable/new_icon_battery_blue" android:layout_centerVertical="true" />
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:gravity="center" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toRightOf="@id/ivIcon" android:layout_centerInParent="true" />
+            <TextView android:textSize="@dimen/text_size_normal_12" android:gravity="center" android:id="@id/tvStatus" android:background="#ffefef" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="24.0dp" android:minWidth="80.0dp" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="10.0dp">
+            <TextView android:textSize="15.0sp" android:gravity="center" android:id="@id/tvType" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:layout_width="7.0dp" android:layout_height="14.0dp" android:src="@drawable/new_icon_member_btn_more" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:background="#e5e5e5" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,43 @@
+package com.bun.miitmdid.p005c.p010f;
+
+import android.content.Context;
+import com.bun.supplier.InnerIdSupplier;
+import com.bun.supplier.SupplierListener;
+
+/* JADX INFO: renamed from: com.bun.miitmdid.c.f.a */
+/* JADX INFO: loaded from: classes.dex */
+public class C1208a implements InnerIdSupplier {
+
+    /* JADX INFO: renamed from: a */
+    private Context f4511a;
+
+    public C1208a(Context context) {
+        this.f4511a = context;
+    }
+
+    @Override // com.bun.supplier.InnerIdSupplier
+    /* JADX INFO: renamed from: a */
+    public native void mo4833a(SupplierListener supplierListener);
+
+    @Override // com.bun.supplier.InnerIdSupplier
+    /* JADX INFO: renamed from: a */
+    public native boolean mo4834a();
+
+    @Override // com.bun.supplier.IdSupplier
+    public native String getAAID();
+
+    @Override // com.bun.supplier.IdSupplier
+    public native String getOAID();
+
+    @Override // com.bun.supplier.InnerIdSupplier
+    public native String getUDID();
+
+    @Override // com.bun.supplier.IdSupplier
+    public native String getVAID();
+
+    @Override // com.bun.supplier.IdSupplier
+    public native boolean isSupported();
+
+    @Override // com.bun.supplier.InnerIdSupplier
+    public native void shutDown();
+}

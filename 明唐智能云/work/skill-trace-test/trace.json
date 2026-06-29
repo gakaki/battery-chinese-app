@@ -1,0 +1,56 @@
+{
+  "input_url": "https://bms.mtxnyjs.com/AppDownload/index.html",
+  "final_url": "https://bms.mtxnyjs.com/AppDownload/index.html",
+  "links": [
+    "https://bms.mtxnyjs.com/AppDownload/assets/css/main.css",
+    "https://bms.mtxnyjs.com/AppDownload/assets/css/noscript.css",
+    "https://bms.mtxnyjs.com/index.php/company/v1.0/login/getAndroidAppUrlDownload",
+    "https://itunes.apple.com/cn/app/id1530516697?mt=8",
+    "https://bms.mtxnyjs.com/AppDownload/images/imagebg.jpg",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/jquery.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/jquery.scrolly.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/browser.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/breakpoints.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/util.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/main.js"
+  ],
+  "likely_android_links": [
+    "https://bms.mtxnyjs.com/AppDownload/assets/css/main.css",
+    "https://bms.mtxnyjs.com/AppDownload/assets/css/noscript.css",
+    "https://bms.mtxnyjs.com/index.php/company/v1.0/login/getAndroidAppUrlDownload",
+    "https://bms.mtxnyjs.com/AppDownload/images/imagebg.jpg",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/jquery.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/jquery.scrolly.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/browser.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/breakpoints.min.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/util.js",
+    "https://bms.mtxnyjs.com/AppDownload/assets/js/main.js"
+  ],
+  "apk_links": [],
+  "downloaded": [],
+  "events": [
+    {
+      "type": "start",
+      "url": "https://bms.mtxnyjs.com/AppDownload/index.html"
+    },
+    {
+      "type": "response",
+      "url": "https://bms.mtxnyjs.com/AppDownload/index.html",
+      "status": 200,
+      "headers": {
+        "Date": "Mon, 15 Jun 2026 06:19:23 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "1270",
+        "Connection": "close",
+        "Set-Cookie": "acw_tc=784dfd1217815043631363712ea90aa72629f502233748deedf8779d22705b;path=/;HttpOnly;Max-Age=1800",
+        "Vary": "Accept-Encoding",
+        "Last-Modified": "Wed, 04 Feb 2026 11:22:33 GMT",
+        "ETag": "\"69832bf9-4f6\"",
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Headers": "X-Requested-With",
+        "Access-Control-Allow-Methods": "GET,POST,OPTIONS",
+        "Accept-Ranges": "bytes"
+      }
+    }
+  ]
+}

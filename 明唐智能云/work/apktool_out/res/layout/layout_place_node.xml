@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?android:selectableItemBackground" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="48.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.github.johnkil.print.PrintView android:id="@id/arrow_icon" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" app:iconColor="@android:color/white" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="20.0dp" app:iconText="@string/ic_keyboard_arrow_right" />
+    <com.github.johnkil.print.PrintView android:textSize="13.0sp" android:textColor="@android:color/white" android:id="@id/like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:iconColor="@color/text_lgray" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="20.0dp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toLeftOf="@id/like" android:layout_toRightOf="@id/arrow_icon" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/text_lgray" android:id="@id/place_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="My Hotel" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.github.johnkil.print.PrintView android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="@color/text_lgray" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="9.0dp" app:iconText="@string/ic_star" />
+            <com.github.johnkil.print.PrintView android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="@color/text_lgray" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="9.0dp" app:iconText="@string/ic_star" />
+            <com.github.johnkil.print.PrintView android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="@color/text_lgray" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="9.0dp" app:iconText="@string/ic_star" />
+            <com.github.johnkil.print.PrintView android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="@color/text_lgray" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="9.0dp" app:iconText="@string/ic_star" />
+            <com.github.johnkil.print.PrintView android:layout_width="wrap_content" android:layout_height="wrap_content" app:iconColor="@color/text_lgray" app:iconFont="fonts/material-icon-font.ttf" app:iconSize="9.0dp" app:iconText="@string/ic_star_outline" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

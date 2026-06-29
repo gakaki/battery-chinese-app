@@ -1,0 +1,123 @@
+[
+  {
+    "id": "d280",
+    "size": 1353,
+    "hits": [
+      "/login",
+      "/register",
+      "/getInfo",
+      "/captchaImage",
+      "/system/user/profile/updatePwd",
+      "chcp.json"
+    ]
+  },
+  {
+    "id": "bc66",
+    "size": 46226,
+    "hits": [
+      "pages/bmsIndex/bmsIndex.vue",
+      "/getInfo",
+      "chcp.json"
+    ]
+  },
+  {
+    "id": "20c6",
+    "size": 5507,
+    "hits": [
+      "pages/register/register.vue",
+      "/login",
+      "/register"
+    ]
+  },
+  {
+    "id": "46e9",
+    "size": 2117,
+    "hits": [
+      "App.vue",
+      "wxpusher",
+      "chcp.json"
+    ]
+  },
+  {
+    "id": "f5d8",
+    "size": 4896,
+    "hits": [
+      "pages/login/login.vue",
+      "/login"
+    ]
+  },
+  {
+    "id": "14a6",
+    "size": 2911,
+    "hits": [
+      "utils/request.js",
+      "nas.navbar.top:8363"
+    ]
+  },
+  {
+    "id": "b511",
+    "size": 1728,
+    "hits": [
+      "store/modules/user.js",
+      "/login"
+    ]
+  },
+  {
+    "id": "867f",
+    "size": 1424,
+    "hits": [
+      "/login",
+      "/register"
+    ]
+  },
+  {
+    "id": "c16f",
+    "size": 1210,
+    "hits": [
+      "/login",
+      "/register"
+    ]
+  },
+  {
+    "id": "bddc",
+    "size": 6541,
+    "hits": [
+      "pages/change-password/change-password.vue"
+    ]
+  },
+  {
+    "id": "6559",
+    "size": 1107,
+    "hits": [
+      "static/bms/utils/ble.js"
+    ]
+  },
+  {
+    "id": "0aff",
+    "size": 630,
+    "hits": [
+      "demos/map-wx/map-wx.vue"
+    ]
+  },
+  {
+    "id": "2e27",
+    "size": 617,
+    "hits": [
+      "/login"
+    ]
+  },
+  {
+    "id": "3c7e",
+    "size": 411,
+    "hits": [
+      "utils/axios.js"
+    ]
+  },
+  {
+    "id": "16ac",
+    "size": 232,
+    "hits": [
+      "wxpusher"
+    ]
+  }
+]

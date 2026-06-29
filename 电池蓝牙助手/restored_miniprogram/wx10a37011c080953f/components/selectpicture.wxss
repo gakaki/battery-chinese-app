@@ -1,0 +1,6 @@
+.upload{background:#fff;-webkit-flex-direction:column;flex-direction:column;height:auto;margin-left:30rpx}
+.add-pic,.upload{display:-webkit-flex;display:flex;margin-top:10rpx}
+.add-pic{-webkit-flex-wrap:wrap;flex-wrap:wrap;padding:23rpx 0}
+.imgbox-cover{border-radius:10rpx}
+.add-pic .imgbox{border:2rpx solid #ebebeb;height:160rpx;margin-bottom:25rpx;margin-right:30rpx;position:relative;width:150rpx}
+.add-pic .delete{height:40rpx;position:absolute;right:-5rpx;top:5rpx;width:40rpx;z-index:999}

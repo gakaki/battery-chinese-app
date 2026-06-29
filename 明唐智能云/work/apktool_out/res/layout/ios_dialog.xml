@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/ios_dialog_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:id="@id/layout_title" android:layout_width="280.0dp" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0dp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:minHeight="100.0dp" android:text="11111" />
+    </RelativeLayout>
+    <View android:background="@color/colorGray" android:layout_width="280.0dp" android:layout_height="1.0dp" android:layout_marginBottom="10.0dp" android:layout_below="@id/layout_title" />
+    <RelativeLayout android:id="@id/bottomoll" android:layout_width="280.0dp" android:layout_height="wrap_content" android:layout_below="@id/layout_title">
+        <LinearLayout android:layout_width="280.0dp" android:layout_height="wrap_content">
+            <Button android:textSize="18.0sp" android:textColor="@android:color/black" android:id="@id/btn_cancel" android:background="@null" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/str_btn_cancel" android:layout_weight="1.0" />
+            <View android:id="@id/divider" android:background="@color/colorGray" android:visibility="gone" android:layout_width="1.0dp" android:layout_height="match_parent" />
+            <Button android:textSize="18.0sp" android:textColor="@android:color/black" android:id="@id/btn_exit" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/str_btn_confirm" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

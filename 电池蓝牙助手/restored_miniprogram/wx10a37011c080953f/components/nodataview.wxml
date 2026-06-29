@@ -1,0 +1,8 @@
+<view class="abnor">
+    <view class="abnor__box">
+        <image wx:if="{{image}}" class="abnor__image" mode="widthFix" src="{{image}}"></image>
+        <view class="abnor__text">{{text || '暂无数据'}}</view>
+        <view wx:if="{{tip}}" class="abnor__tip">{{tip}}</view>
+        <button wx:if="{{buttonText}}" class="abnor__btn" bindtap="onTap">{{buttonText}}</button>
+    </view>
+</view>

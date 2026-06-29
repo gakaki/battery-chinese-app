@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <FrameLayout android:layout_gravity="center" android:id="@id/flBack" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/back15" android:layout_width="9.0dp" android:layout_height="15.0dp" android:src="@drawable/new_icon_home_buy_back" />
+        </FrameLayout>
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/res_electronic_fence" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.amap.api.maps.MapView android:id="@id/map3" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff999999" android:id="@id/tvAddress" android:background="@color/white" android:padding="15.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <View android:background="@color/textColorGrayF0F0F0" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <TextView android:textSize="@dimen/text_size_normal_15" android:textColor="@color/white" android:gravity="center" android:id="@id/tvEdit" android:background="@drawable/new_icon_login_bg" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="30.0dp" android:layout_marginRight="30.0dp" android:layout_marginBottom="20.0dp" android:text="@string/res_edit" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_tips" android:background="@drawable/shape2" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_marginLeft="30.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="30.0dp" android:text="@string/str_fence_tips" android:layout_alignParentTop="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/iv_loacate" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/new_icon_home_position_there" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_undo" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/icon_undo" android:layout_below="@id/iv_loacate" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

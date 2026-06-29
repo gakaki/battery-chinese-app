@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="30.0dp" android:paddingRight="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/shape3_2" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="18.0sp" android:textColor="#ff333333" android:gravity="center" android:id="@id/toast10_title" android:background="@drawable/shape3_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:text="@string/enter_fence_number" />
+            <EditText android:textSize="@dimen/text_size_normal_14" android:id="@id/etContent" android:background="@drawable/shape1_2" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="20.0dp" android:hint="@string/enter_fence_number" android:singleLine="true" />
+            <View android:background="#ffcfcfcf" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+            <TextView android:textSize="15.0sp" android:textColor="#ff0384e6" android:gravity="center" android:id="@id/text_toast15" android:background="@drawable/shape3_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/res_return" android:layout_weight="1.0" />
+            <TextView android:textSize="15.0sp" android:textColor="#ff0384e6" android:gravity="center" android:id="@id/text_toast16" android:background="@drawable/shape3_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/confirm" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

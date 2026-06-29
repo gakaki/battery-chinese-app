@@ -1,0 +1,8 @@
+{
+  "baseUrl": "https://manage.sczxnet.com:8000",
+  "batteryCode": "BT104805025AXXN251004071",
+  "bmsSn": "",
+  "token": "PASTE_YOUR_APP_TOKEN_HERE",
+  "operator": "",
+  "pollSeconds": 60
+}

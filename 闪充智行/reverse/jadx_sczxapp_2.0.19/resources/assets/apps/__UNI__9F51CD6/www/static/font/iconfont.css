@@ -1,0 +1,283 @@
+@font-face {
+	font-family: "iconfont";
+	src: url('@/static/font/iconfont.ttf') format('truetype'),
+		url('https://at.alicdn.com/t/c/font_3675738_2dkj886vr6p.woff2?t=1669721674861') format('woff2'),
+		url('https://at.alicdn.com/t/c/font_3675738_2dkj886vr6p.woff?t=1669721674861') format('woff'),
+		url('https://at.alicdn.com/t/c/font_3675738_2dkj886vr6p.ttf?t=1669721674861') format('truetype'),
+		url('https://at.alicdn.com/t/c/font_3675738_2dkj886vr6p.svg?t=1669721674861#iconfont') format('svg');
+}
+
+.iconfont {
+	font-family: "iconfont" !important;
+	font-size: 16px;
+	/* #ifndef APP-NVUE */
+	display: inline-block;
+	/* #endif */
+	font-style: normal;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.icon-user:before {
+	content: "\e7ae";
+}
+
+.icon-password:before {
+	content: "\e8b2";
+}
+
+.icon-code:before {
+	content: "\e699";
+}
+
+.icon-setting:before {
+	content: "\e6cc";
+}
+
+.icon-share:before {
+	content: "\e739";
+}
+
+.icon-edit:before {
+	content: "\e60c";
+}
+
+.icon-version:before {
+	content: "\e63f";
+}
+
+.icon-service:before {
+	content: "\e6ff";
+}
+
+.icon-friendfill:before {
+	content: "\e726";
+}
+
+.icon-community:before {
+	content: "\e741";
+}
+
+.icon-people:before {
+	content: "\e736";
+}
+
+.icon-dianzan:before {
+	content: "\ec7f";
+}
+
+.icon-right:before {
+	content: "\e7eb";
+}
+
+.icon-logout:before {
+	content: "\e61d";
+}
+
+.icon-help:before {
+	content: "\e616";
+}
+
+.icon-github:before {
+	content: "\e628";
+}
+
+.icon-aixin:before {
+	content: "\e601";
+}
+
+.icon-clean:before {
+	content: "\e607";
+}
+
+.icon-refresh:before {
+	content: "\e604";
+}
+
+.icon-arrows-solid:before {
+	content: "\e632";
+}
+
+.icon-arrows:before {
+	content: "\e619";
+}
+
+.icon-clock:before {
+	content: "\e602";
+}
+
+.icon-home:before {
+	content: "\e60c";
+}
+
+.icon-device:before {
+	content: "\e60d";
+}
+
+.icon-notice:before {
+	content: "\e60e";
+}
+
+.icon-mine:before {
+	content: "\e60f";
+}
+
+.icon-close:before {
+	content: "\e61f";
+}
+
+.icon-mark:before {
+	content: "\e603";
+}
+
+.icon-phone:before {
+	content: "\e61a";
+}
+
+.icon-refresh:before {
+	content: "\e607";
+}
+
+.icon-location:before {
+	content: "\e608";
+}
+
+.icon-lease:before {
+	content: "\e609";
+}
+
+.icon-invite:before {
+	content: "\e60a";
+}
+
+.icon-b-refresh:before {
+	content: "\e613";
+}
+
+.icon-voltage:before {
+	content: "\e621";
+}
+
+.icon-electricity:before {
+	content: "\e622";
+}
+
+.icon-temperature:before {
+	content: "\e623";
+}
+
+.icon-scan:before {
+	content: "\e60b";
+}
+
+.icon-out-lease:before {
+	content: "\e638";
+}
+
+.icon-change-bt:before {
+	content: "\e615";
+}
+
+.icon-lock:before {
+	content: "\e616";
+}
+
+.icon-unlock:before {
+	content: "\e62e";
+}
+
+.icon-battery-n:before {
+	content: "\e63a";
+}
+
+.icon-battery-p:before {
+	content: "\e61b";
+}
+
+.icon-freeze:before {
+	content: "\e626";
+}
+
+.icon-order-form:before {
+	content: "\e637";
+}
+
+.icon-deposit:before {
+	content: "\e627";
+}
+
+.icon-rent:before {
+	content: "\e639";
+}
+
+.icon-change:before {
+	content: "\e628";
+}
+
+.icon-about:before {
+	content: "\e629";
+}
+
+.icon-repairs:before {
+	content: "\e601";
+}
+
+.icon-upload:before {
+	content: "\e62a";
+}
+
+.icon-buy:before {
+	content: "\e62b";
+}
+
+.icon-authentication:before {
+	content: "\e62c";
+}
+
+.icon-search:before {
+	content: "\e62f";
+}
+
+.icon-map:before {
+	content: "\e612";
+}
+
+.icon-phone:before {
+	content: "\e61a";
+}
+
+.icon-phone-n:before {
+	content: "\e630";
+}
+
+.icon-change-battery:before {
+	content: "\e631";
+}
+
+.icon-service:before {
+	content: "\e633";
+}
+
+.icon-image:before {
+	content: "\e61d";
+}
+
+.icon-e634:before {
+	content: "\e634";
+}
+
+.icon-e635:before {
+	content: "\e635";
+}
+
+.icon-e636:before {
+	content: "\e636";
+}
+
+.icon-e63d:before {
+	content: "\e63d";
+}
+
+.icon-e63e:before {
+	content: "\e63e";
+}

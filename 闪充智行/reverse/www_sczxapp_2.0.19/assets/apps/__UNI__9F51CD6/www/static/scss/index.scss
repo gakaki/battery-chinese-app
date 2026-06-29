@@ -1,0 +1,70 @@
+// global
+@import './global.scss';
+// color-ui
+/* #ifndef APP-NVUE */
+@import '@/static/scss/colorui.css';
+/* #endif */
+
+// iconfont
+@import '@/static/font/iconfont.css';
+
+.font-14 {
+	font-size: 14px;
+}
+.font-24 {
+	font-size: 24px;
+}
+.text-fff {
+	color: #fff;
+}
+.text-666 {
+	color: #666;
+}
+.text-999 {
+	color: #999;
+}
+.text-333 {
+	color: #333;
+}
+.MiSans {
+	font-family: MiSans, MiSans;
+}
+
+.ml-10px {
+	margin-left: 10px;
+}
+.mt-10px {
+	margin-top: 10px;
+}
+.flex {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+}
+.justify-between {
+	justify-content: space-between;
+}
+.text-center {
+	text-align: center;
+}
+.font-40 {
+	font-size: 40rpx;
+}
+.font-36 {
+	font-size: 36rpx;
+}
+.font-30 {
+	font-size: 30rpx;
+}
+.font-weight-700 {
+	font-weight: 700;
+}
+.font-weight-600 {
+	font-weight: 600;
+}
+.font-weight-500 {
+	font-weight: 500;
+}
+.font-weight-400 {
+	font-weight: 400;
+}

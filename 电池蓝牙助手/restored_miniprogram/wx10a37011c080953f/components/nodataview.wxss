@@ -1,0 +1,7 @@
+.abnor{display:block;height:auto;overflow:visible;padding-bottom:500rpx;position:relative;width:100%}
+.abnor__box{-webkit-align-items:center;align-items:center;bottom:0;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;height:500rpx;-webkit-justify-content:center;justify-content:center;left:0;position:absolute;right:0;top:0}
+.abnor__btn{background-color:red;border:0;border-radius:10rpx;color:#fff;font-size:28rpx;height:66rpx;line-height:66rpx;margin-top:30rpx;min-width:228rpx;overflow:hidden;padding:0 30rpx;text-align:center}
+.abnor__btn:active{background-color:#f5456e}
+.abnor__image{background:transparent no-repeat;background-size:cover;width:514rpx}
+.abnor__text{color:#333;font-size:28rpx;margin-top:30rpx}
+.abnor__tip{color:#666;font-size:24rpx;margin-top:20rpx}

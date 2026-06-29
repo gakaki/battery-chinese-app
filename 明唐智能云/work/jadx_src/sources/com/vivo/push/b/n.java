@@ -1,0 +1,60 @@
+package com.vivo.push.b;
+
+/* JADX INFO: compiled from: OnLogReceiveCommand.java */
+/* JADX INFO: loaded from: classes2.dex */
+public final class n extends s {
+    private String a;
+    private int b;
+    private boolean c;
+
+    @Override // com.vivo.push.b.s, com.vivo.push.o
+    public final String toString() {
+        return "OnLogCommand";
+    }
+
+    public n() {
+        super(7);
+        this.b = 0;
+        this.c = false;
+    }
+
+    public final String d() {
+        return this.a;
+    }
+
+    public final void b(String str) {
+        this.a = str;
+    }
+
+    public final int e() {
+        return this.b;
+    }
+
+    public final void a(int i) {
+        this.b = i;
+    }
+
+    public final boolean f() {
+        return this.c;
+    }
+
+    public final void a(boolean z) {
+        this.c = z;
+    }
+
+    @Override // com.vivo.push.b.s, com.vivo.push.o
+    protected final void c(com.vivo.push.a aVar) {
+        super.c(aVar);
+        aVar.a("content", this.a);
+        aVar.a("log_level", this.b);
+        aVar.a("is_server_log", this.c);
+    }
+
+    @Override // com.vivo.push.b.s, com.vivo.push.o
+    protected final void d(com.vivo.push.a aVar) {
+        super.d(aVar);
+        this.a = aVar.a("content");
+        this.b = aVar.b("log_level", 0);
+        this.c = aVar.e("is_server_log");
+    }
+}

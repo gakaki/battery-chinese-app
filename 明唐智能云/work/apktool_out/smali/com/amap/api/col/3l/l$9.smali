@@ -1,0 +1,76 @@
+.class final Lcom/amap/api/col/3l/l$9;
+.super Ljava/lang/Object;
+.source "AMapDelegateImp.java"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/amap/api/col/3l/l;->c(Landroid/view/MotionEvent;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Landroid/view/MotionEvent;
+
+.field final synthetic b:Lcom/amap/api/col/3l/l;
+
+
+# direct methods
+.method constructor <init>(Lcom/amap/api/col/3l/l;Landroid/view/MotionEvent;)V
+    .locals 0
+
+    .line 2310
+    iput-object p1, p0, Lcom/amap/api/col/3l/l$9;->b:Lcom/amap/api/col/3l/l;
+
+    iput-object p2, p0, Lcom/amap/api/col/3l/l$9;->a:Landroid/view/MotionEvent;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 2315
+    :try_start_0
+    iget-object v0, p0, Lcom/amap/api/col/3l/l$9;->b:Lcom/amap/api/col/3l/l;
+
+    iget-object v0, v0, Lcom/amap/api/col/3l/l;->f:Lcom/autonavi/base/ae/gmap/GLMapEngine;
+
+    iget-object v1, p0, Lcom/amap/api/col/3l/l$9;->a:Landroid/view/MotionEvent;
+
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/amap/api/col/3l/l$9;->a:Landroid/view/MotionEvent;
+
+    invoke-virtual {v2}, Landroid/view/MotionEvent;->getY()F
+
+    move-result v2
+
+    invoke-virtual {v0, v1, v2}, Lcom/autonavi/base/ae/gmap/GLMapEngine;->addGestureSingleTapMessage(FF)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    .line 2317
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    return-void
+.end method

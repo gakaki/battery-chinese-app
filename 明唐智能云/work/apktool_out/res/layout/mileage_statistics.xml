@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/activity_main" android:background="#fff6f6f6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#ffffffff" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="30.0dp">
+        <FrameLayout android:layout_gravity="center" android:id="@id/flBack" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/back19" android:layout_width="9.0dp" android:layout_height="15.0dp" android:src="@drawable/new_icon_home_buy_back" />
+        </FrameLayout>
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_lic_title" android:layout_centerInParent="true" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff0384e6" android:gravity="center" android:id="@id/ll_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:text="@string/select_date" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/shape3_2" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="20.0dp">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="13.0sp" android:textColor="#ff8d8d8d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_lic_km" />
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                <TextView android:textSize="13.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_total_lic" />
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff0384e6" android:id="@id/textView56" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" />
+                <TextView android:textSize="13.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="km" />
+            </LinearLayout>
+        </RelativeLayout>
+        <com.github.mikephil.charting.charts.BarChart android:layout_gravity="center_horizontal" android:id="@id/bar_chart" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" />
+    </LinearLayout>
+</LinearLayout>

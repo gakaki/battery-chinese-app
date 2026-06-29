@@ -1,0 +1,12 @@
+{
+  "name": "reconstructed-uniapp-bms",
+  "version": "1.3.30-reconstructed",
+  "description": "Reconstructed UniApp BMS business layer from decompiled APK analysis.",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

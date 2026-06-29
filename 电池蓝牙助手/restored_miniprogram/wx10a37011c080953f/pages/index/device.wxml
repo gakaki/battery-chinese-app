@@ -1,0 +1,32 @@
+<view class="page-device">
+    <cu-custom bgColor="bg-white" isBack="{{true}}">
+        <view slot="content">蓝牙电池助手</view>
+    </cu-custom>
+    <view class="info bg-white">
+        <view class="battery">
+            <image class="batteryicon" src="../../static/index/icon_battery2.jpg"></image>
+            <view class="soc text-blue">{{cmd._8902.no2 || 0}}%</view>
+        </view>
+    </view>
+    <view class="box2">
+        <view class="h">
+            <view class="v flex-sub">
+                <view class="value text-blue">{{cmd._8902.no4 || '--'}}</view>
+                <view class="name">总电压</view>
+            </view>
+            <view class="v flex-sub">
+                <view class="value text-blue">{{cmd._8902.no5 || '--'}}</view>
+                <view class="name">总电流</view>
+            </view>
+            <view class="v flex-sub">
+                <view class="value text-blue">{{cmd._8902.no7 || '--'}}</view>
+                <view class="name">电芯串数</view>
+            </view>
+        </view>
+    </view>
+    <view class="box3">
+        <view class="v flex-sub margin-top-sm">
+            <view class="text-bold text-xl">电池控制</view>
+        </view>
+    </view>
+</view>

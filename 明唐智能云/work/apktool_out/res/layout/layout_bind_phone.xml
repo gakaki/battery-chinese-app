@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/relativeLayout" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <FrameLayout android:layout_gravity="center" android:id="@id/flBack" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/back5" android:layout_width="9.0dp" android:layout_height="15.0dp" android:src="@drawable/new_icon_home_buy_back" />
+        </FrameLayout>
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/str_bindPhone" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/gray" android:layout_gravity="left|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" android:text="@string/str_bind_phone_hint" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" android:text="@string/str_tobind_phone" />
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+        <EditText android:textSize="15.0sp" android:ellipsize="end" android:id="@id/et_bind_phone" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="100.0dp" android:hint="@string/str_tobind_phone_hint" android:lines="1" android:maxLength="18" android:layout_centerVertical="true" android:inputType="numberDecimal" />
+        <ImageView android:layout_gravity="right" android:id="@id/iv_del_phone" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_store_login_delete" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="#ffe8e8e8" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" />
+    <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="30.0dp" android:text="@string/str_login_pwd" />
+    <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+        <EditText android:textSize="15.0sp" android:ellipsize="end" android:id="@id/et_login_pwd" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="100.0dp" android:hint="@string/str_input_pwd" android:lines="1" android:maxLength="18" android:layout_centerVertical="true" android:inputType="textPassword" />
+        <ImageView android:id="@id/iv_pwd_eye" android:layout_width="20.0dp" android:layout_height="40.0dp" android:layout_marginRight="15.0dp" android:src="@drawable/new_icon_store_login_closeeye" android:layout_toLeftOf="@id/iv_del_pwd" android:layout_centerVertical="true" />
+        <ImageView android:layout_gravity="right" android:id="@id/iv_del_pwd" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_store_login_delete" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:background="#ffe8e8e8" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="40.0dp" android:layout_marginRight="30.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_submit" android:background="@drawable/shape2" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="@string/submit" />
+    </LinearLayout>
+</LinearLayout>

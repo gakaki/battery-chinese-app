@@ -1,0 +1,401 @@
+/*图片*/
+image {
+	vertical-align: middle;
+}
+
+/* 满屏页面 */
+.me-root-full {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	min-height: 100%;
+	box-sizing: border-box;
+}
+
+.me-page-root {
+	min-height: 100vh;
+}
+
+.me-proot {
+	font-size: 24rpx;
+	color: #333;
+}
+
+
+/* flex布局 */
+
+/* 横向 */
+.me-fx-row {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+}
+
+.me-fx-row-start-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	align-items: center;
+}
+
+.me-fx-row-start-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	align-items: flex-end;
+}
+
+.me-fx-row-sb {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: space-between;
+}
+
+.me-fx-row-sb-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: space-between;
+	align-items: center;
+}
+
+.me-fx-row-sb-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: space-between;
+	align-items: flex-end;
+}
+
+.me-fx-row-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: center;
+}
+
+.me-fx-row-c-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: center;
+	align-items: center;
+}
+
+.me-fx-row-c-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: center;
+	align-items: flex-end;
+}
+
+.me-fx-row-sa {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: space-around;
+}
+
+.me-fx-row-sa-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: space-around;
+	align-items: center;
+}
+
+.me-fx-row-sa-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: space-around;
+	align-items: flex-end;
+}
+
+.me-fx-row-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: flex-end;
+}
+
+.me-fx-row-end-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: flex-end;
+	align-items: center;
+}
+
+.me-fx-row-end-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	/* #endif */
+
+	/* #ifdef APP-NVUE */
+	flex-direction: row;
+	/* #endif */
+	justify-content: flex-end;
+	align-items: flex-end;
+}
+
+/* 纵向 */
+.me-fx-col {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+}
+
+.me-fx-col-start-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	align-items: center;
+}
+
+.me-fx-col-start-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	align-items: flex-end;
+}
+
+.me-fx-col-sb {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: space-between;
+}
+
+.me-fx-col-sb-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: space-between;
+	align-items: center;
+}
+
+.me-fx-col-sb-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: space-between;
+	align-items: flex-end;
+}
+
+.me-fx-col-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: center;
+}
+
+.me-fx-col-c-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: center;
+	align-items: center;
+}
+
+.me-fx-col-c-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: center;
+	align-items: flex-end;
+}
+
+.me-fx-col-sa {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: space-around;
+}
+
+.me-fx-col-sa-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: space-around;
+	align-items: center;
+}
+
+.me-fx-col-sa-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: space-around;
+	align-items: flex-end;
+}
+
+.me-fx-col-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: flex-end;
+}
+
+.me-fx-col-end-c {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: flex-end;
+	align-items: center;
+}
+
+.me-fx-col-end-end {
+	/* #ifndef APP-NVUE */
+	display: flex;
+	flex-direction: column;
+	/* #endif */
+	justify-content: flex-end;
+	align-items: flex-end;
+}
+
+.me-fx-1 {
+	flex: 1;
+}
+
+
+
+
+/* 浮动布局 */
+/* 浮动元素父容器 */
+.me-ft-p::after {
+	content: '';
+	/* #ifndef APP-NVUE */
+	display: block;
+
+	/* #endif */
+	clear: both;
+}
+
+/* 左浮动 */
+.me-lt-ft {
+	float: left;
+}
+
+/* 又浮动 */
+.me-rt-ft {
+	float: right;
+}
+
+
+/* 多余文本省略号截取样式 */
+.me-full-text {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	
+	/* #ifndef APP-NVUE */
+	display: -webkit-box;
+	-webkit-line-clamp: 1;
+	-webkit-box-orient: vertical;
+	/* #endif */
+	
+	/* #ifdef APP-NVUE */
+	 lines: 1; 
+	/* #endif */
+}
+
+.me-full-line2 {
+	-webkit-line-clamp: 2;
+	/* #ifdef APP-NVUE */
+	 lines: 2; 
+	/* #endif */
+}
+
+.me-full-line3 {
+	-webkit-line-clamp: 3;
+	/* #ifdef APP-NVUE */
+	 lines: 3; 
+	/* #endif */
+}
+
+
+
+/* 定位 */
+.me-ptn-rel {
+	position: relative;
+}
+
+.me-ptn-abs {
+	position: absolute;
+}
+
+.me-ptn-fixed {
+	position: fixed;
+}

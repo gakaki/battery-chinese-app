@@ -1,0 +1,6 @@
+.btn-parent{margin-left:20rpx;margin-right:20rpx}
+.btn-parent .btn{height:70rpx;padding:20rpx}
+.device_list{background:#fbfcff;border-radius:20rpx;bottom:10rpx;box-shadow:0rpx 4rpx 12rpx 3rpx rgba(79,93,121,.11);margin:10rpx 10rpx 0;width:730rpx}
+.device_item{border-bottom:2rpx solid #f2f2f2;color:#666;padding:20rpx}
+.device_item .name{-webkit-align-items:center;align-items:center;display:-webkit-flex;display:flex;-webkit-flex-direction:row;flex-direction:row}
+.scan{font-size:40rpx;margin-left:20rpx;padding:10rpx}

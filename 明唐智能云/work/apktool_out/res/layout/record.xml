@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/relativeLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="30.0dp" android:layout_marginBottom="10.0dp">
+        <ImageView android:layout_gravity="center" android:id="@id/back13" android:layout_width="9.0dp" android:layout_height="15.0dp" android:src="@drawable/new_icon_home_buy_back" android:layout_centerVertical="true" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="#ff333333" android:gravity="center" android:id="@id/text_repair" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="记录" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ListView android:layout_gravity="center" android:id="@id/listView4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/aaa" />
+</LinearLayout>

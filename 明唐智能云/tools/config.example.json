@@ -1,0 +1,12 @@
+{
+  "username": "",
+  "password": "",
+  "sid": "",
+  "userkey": "",
+  "key": "id-local-monitor",
+  "device_number": "",
+  "device_id": "",
+  "lang": "zh_CN",
+  "poll_seconds": 10,
+  "include_graph": false
+}

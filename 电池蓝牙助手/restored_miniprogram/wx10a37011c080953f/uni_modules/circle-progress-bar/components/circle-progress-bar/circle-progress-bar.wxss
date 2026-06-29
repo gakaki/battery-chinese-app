@@ -1,0 +1,6 @@
+.circle-progress-bar.data-v-02e19edf{position:relative}
+.bg.data-v-02e19edf,.border-back.data-v-02e19edf,.circle.data-v-02e19edf{border-radius:50%;box-sizing:border-box;height:100%;position:absolute;width:100%}
+.circle.data-v-02e19edf{z-index:1}
+.border-back.data-v-02e19edf{height:calc(100% - 1px);left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);width:calc(100% - 1px)}
+.point.data-v-02e19edf{border-radius:50%;position:absolute;z-index:1}
+.center.data-v-02e19edf{left:50%;position:absolute;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);z-index:2}

@@ -1,0 +1,31 @@
+package com.dcloud.zxing2.client.result;
+
+/* JADX INFO: compiled from: r8-map-id-4693bad0aaa94051d701483b5008bd96bc8e944ba1f0761f87775fd00bab3ef9 */
+/* JADX INFO: loaded from: classes.dex */
+public final class ProductParsedResult extends ParsedResult {
+    private final String normalizedProductID;
+    private final String productID;
+
+    ProductParsedResult(String str) {
+        this(str, str);
+    }
+
+    @Override // com.dcloud.zxing2.client.result.ParsedResult
+    public String getDisplayResult() {
+        return this.productID;
+    }
+
+    public String getNormalizedProductID() {
+        return this.normalizedProductID;
+    }
+
+    public String getProductID() {
+        return this.productID;
+    }
+
+    ProductParsedResult(String str, String str2) {
+        super(ParsedResultType.PRODUCT);
+        this.productID = str;
+        this.normalizedProductID = str2;
+    }
+}

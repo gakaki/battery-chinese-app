@@ -1,0 +1,32 @@
+package io.dcloud.common.adapter.ui.webview;
+
+import io.dcloud.common.adapter.ui.AdaWebview;
+import io.dcloud.common.adapter.util.PlatformUtil;
+import org.json.JSONArray;
+
+/* JADX INFO: compiled from: r8-map-id-4693bad0aaa94051d701483b5008bd96bc8e944ba1f0761f87775fd00bab3ef9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class PerWrapper {
+    public String action;
+    public JSONArray args;
+    public boolean async;
+    private Object result;
+    public String service;
+    public AdaWebview webview;
+
+    public PerWrapper(Object obj, AdaWebview adaWebview, String str, String str2, JSONArray jSONArray, boolean z) {
+        this.result = obj;
+        this.webview = adaWebview;
+        this.service = str;
+        this.action = str2;
+        this.args = jSONArray;
+        this.async = z;
+    }
+
+    public void confirm(String str) {
+        Object obj = this.result;
+        if (obj != null) {
+            PlatformUtil.invokeMethod(obj, "confirm", new Class[]{String.class}, str);
+        }
+    }
+}

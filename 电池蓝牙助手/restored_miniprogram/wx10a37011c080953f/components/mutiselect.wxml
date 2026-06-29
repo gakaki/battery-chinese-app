@@ -1,0 +1,16 @@
+<view wx:if="{{show}}" class="cu-dialog">
+    <view class="mu-container bg-white">
+        <view class="mu-title">
+            <view class="flex-sub text-lg">请选择</view>
+            <text class="cuIcon-close mu-close" bindtap="close"></text>
+        </view>
+        <view class="cu-list menu text-left">
+            <block wx:for="{{list}}" wx:key="index">
+                <view class="cu-item mu-item">
+                    <view class="flex-sub mu-item-name">{{item.name || item}}</view>
+                </view>
+            </block>
+        </view>
+        <button class="cu-btn bg-btn-blue mu-btn" bindtap="confirm">确定</button>
+    </view>
+</view>

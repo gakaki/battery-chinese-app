@@ -1,0 +1,13 @@
+<view class="upload">
+    <view class="add-pic">
+        <block wx:for="{{images}}" wx:key="index">
+            <view class="imgbox">
+                <image class="imgbox-cover" mode="aspectFill" src="{{item.fullUrl || item}}"></image>
+                <text class="delete cuIcon-close" bindtap="deleteImage" data-index="{{index}}"></text>
+            </view>
+        </block>
+        <view class="imgbox" bindtap="chooseImage">
+            <image mode="aspectFill" src="../static/index/icon_addpic.png"></image>
+        </view>
+    </view>
+</view>

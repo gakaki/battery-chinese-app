@@ -1,0 +1,6 @@
+<view class="item text-df">
+    <view class="h">
+        <view class="l">{{l}}</view>
+        <view class="r flex-sub">{{r}}</view>
+    </view>
+</view>

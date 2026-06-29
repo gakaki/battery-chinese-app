@@ -1,0 +1,36 @@
+package com.github.mikephil.charting.utils;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class FSize {
+    public final float height;
+    public final float width;
+
+    public FSize(float f, float f2) {
+        this.width = f;
+        this.height = f2;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
+        }
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof FSize) {
+            FSize fSize = (FSize) obj;
+            if (this.width == fSize.width && this.height == fSize.height) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public String toString() {
+        return String.valueOf(this.width) + "x" + this.height;
+    }
+
+    public int hashCode() {
+        return Float.floatToIntBits(this.width) ^ Float.floatToIntBits(this.height);
+    }
+}

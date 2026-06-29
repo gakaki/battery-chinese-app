@@ -1,0 +1,43 @@
+<view class="page-index">
+    <cu-custom bgColor="bg-white" isBack="{{false}}" isBackArrow="{{false}}">
+        <view slot="left" style="display:flex;flex-direction:row;align-items:center;">
+            <view catchtap="toDevice" class="menu" style="padding-left:0rpx;">设备</view>
+        </view>
+        <view slot="content">蓝牙列表</view>
+        <view slot="right">
+            <image wx:if="{{isDiscovery}}" src="../../static/index/loading.gif" style="width:48rpx;height:48rpx;background:white;"></image>
+        </view>
+    </cu-custom>
+
+    <view class="cu-bar search bg-white">
+        <view class="text-blue scan cuIcon-scan" bindtap="toScan"></view>
+        <view class="search-form round">
+            <text class="cuIcon-search"></text>
+            <input adjust-position="{{false}}" bindinput="onSearch" confirm-type="search" placeholder="搜索名称" type="text" value="{{keyword}}"></input>
+        </view>
+        <view class="action" wx:if="{{keyword}}">
+            <button class="cu-btn bg-green shadow-blur round" bindtap="delSearch">取消搜索</button>
+        </view>
+    </view>
+
+    <scroll-view class="device_list" scroll-y="{{true}}" show-scrollbar="{{false}}">
+        <block wx:for="{{devicesList}}" wx:key="index">
+            <view wx:if="{{item.name.length > 0 && !keyword}}" class="device_item" bindtap="select_deviceId" data-device-id="{{item.deviceId}}">
+                <view class="name">
+                    <text class="flex-sub">{{item.name}}</text>
+                    <text class="text-blue">{{100 + item.RSSI > 0 ? 100 + item.RSSI : 0}}%</text>
+                </view>
+            </view>
+        </block>
+        <block wx:for="{{tempList}}" wx:key="index">
+            <view wx:if="{{item.name.length > 0 && keyword}}" class="device_item" bindtap="select_deviceId" data-device-id="{{item.deviceId}}">
+                <view class="name">
+                    <text class="flex-sub">{{item.name}}</text>
+                    <text class="text-blue">{{100 + item.RSSI > 0 ? 100 + item.RSSI : 0}}%</text>
+                </view>
+            </view>
+        </block>
+    </scroll-view>
+
+    <privacy background="rgba(0, 0, 0, .5)" bind:onHandleAgree="onHandleAgree" color="#5EC955" theme="direction" title="隐私保护指引"></privacy>
+</view>

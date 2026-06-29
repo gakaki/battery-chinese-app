@@ -1,0 +1,21 @@
+var filters = {
+    toFix: function(value) {
+        return value.toFixed(2)
+    },
+    toFix3: function(value) {
+        return value.toFixed(3)
+    },
+    toStr: function(value) {
+        return value.toString()
+    },
+    toNum: function(value) {
+        return value.toNumber()
+    },
+};
+
+module.exports = {
+    toFix: filters.toFix,
+    toFix3: filters.toFix3,
+    toStr: filters.toStr,
+    toNum: filters.toNum,
+};

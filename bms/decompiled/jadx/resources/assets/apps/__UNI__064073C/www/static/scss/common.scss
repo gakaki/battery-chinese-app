@@ -1,0 +1,270 @@
+@import './variable.scss';
+
+/* 通用过渡效果 */
+// 向左滑
+.com-slide-left-enter {
+  transform: translateX(100%);
+}
+.com-slide-left-enter-to {
+  transform: translateX(0);
+}
+.com-slide-left-enter-active {
+  transition: transform .3s ease-out;
+}
+.com-slide-left-leave {
+  transform: translateX(0);
+}
+.com-slide-left-leave-to {
+  transform: translateX(-25%);
+}
+.com-slide-left-leave-active {
+  transition: transform .3s ease-out;
+}
+// 向右滑
+.com-slide-right-enter {
+  transform: translateX(-25%);
+}
+.com-slide-right-enter-to {
+  transform: translateX(0);
+}
+.com-slide-right-enter-active {
+  transition: transform .3s ease-out;
+  z-index: 1;
+}
+.com-slide-right-leave {
+  transform: translateX(0);
+}
+.com-slide-right-leave-to {
+  transform: translateX(100%);
+}
+.com-slide-right-leave-active {
+  transition: transform .3s ease-out;
+  z-index: 2;
+}
+// 淡入淡出
+.com-fade-enter {
+  opacity: 0;
+}
+.com-fade-enter-to {
+  opacity: 1;
+}
+.com-fade-enter-active {
+  transition: opacity .3s ease;
+}
+.com-fade-leave {
+  opacity: 1;
+}
+.com-fade-leave-to {
+  opacity: 0;
+}
+.com-fade-leave-active {
+  transition: opacity .3s ease;
+}
+// 下拉
+.com-dropdown-enter,
+.com-dropdown-leave-to {
+  transform: scaleY(.8);
+  transform-origin: 0 0;
+  opacity: 0;
+}
+.com-dropdown-enter-to,
+.com-dropdown-leave {
+  transform: scaleY(1);
+  transform-origin: 0 0;
+  opacity: 1;
+}
+.com-dropdown-enter-active {
+  transition: all 0.2s;
+}
+.com-dropdown-leave-active {
+  transition: all 0.2s;
+}
+/* 通用过渡效果 */
+
+//按住灰色
+.com-active-gray {
+  position: relative;
+  &:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: inherit;
+    border-color: #000;
+    border-radius: inherit;
+    background: #000;
+    opacity: 0;
+    z-index: 10;
+  }
+  &:active {
+    &:before {
+      opacity: 0.05;
+    }
+  }
+}
+//按住灰色
+
+//按住白色
+.com-active-white {
+  position: relative;
+  &:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: inherit;
+    border-color: #fff;
+    border-radius: inherit;
+    background: #fff;
+    opacity: 0;
+    z-index: 10;
+  }
+  &:active {
+    &:before {
+      opacity: 0.1;
+    }
+  }
+}
+//按住白色
+
+// 通用下拉容器
+.com-dropdown {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: max-content;
+  top: calc(100% + 1px);
+  background: $white;
+  box-shadow: 0px 2px 15px rgba(37, 144, 248, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+// 1行超出省略号显示
+.com-ellipsis1 {
+  white-space: nowrap;
+  word-break: break-all;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// 2行超出省略号显示
+.com-ellipsis2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+// 3行超出省略号显示
+.com-ellipsis3 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+// 顶部导航栏右侧
+.com-nav-bar-right {
+  display: flex;
+  align-items: center;
+  :last-child {
+    margin-right: 0 !important;
+  }
+  i.icon-14 {
+    font-size: 14px;
+    margin-right: 4px;
+    color: $black-6;
+  }
+  i.icon-16 {
+    font-size: 16px;
+    margin-right: 1px;
+    color: $black-6;
+  }
+  i.icon-20 {
+    font-size: 20px;
+    margin-right: 8px;
+    color: $black-6;
+  }
+  span {
+    font-size: 14px;
+    color: $black-6; 
+  }
+  .nav-bar-badge {
+    margin-left: 1px;
+  }
+}
+
+// 通用因子选择容器 
+.com-factor-select-box {
+  background: $white;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+  .com-selected {
+    background: rgba(211, 221, 243, 0.8);
+  }
+  .com-select-list {
+    display: flex;
+    flex-direction: column;
+    .com-select-item:not(:last-child) {
+      position: relative;
+      &::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 1px;
+        left: 0;
+        bottom: 0;
+        background: #F1F1F1;
+      }
+    }
+  }
+}
+
+// 通用带图标多选容器
+.com-icon-multi-select-box {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+	padding: 12px 0 6px;
+	> .com-select-item {
+		width: 25%;
+		margin-bottom: 16px;
+		font-size: 12px;
+		display: flex;
+		flex-direction: column;
+		align-items: center; 
+		margin-bottom: 16px;
+		&.disabled {
+			.com-select-name {
+				opacity: 0.5;
+			}
+		}
+		&.active {
+			.com-select-name {
+				color: #266bff;
+			}
+		}
+		.com-select-name {
+			width: 100%;
+			font-size: 11px;
+			line-height: 15px;
+			color: $black-8;
+			text-align: center;
+			margin-top: 8px;
+		}
+	}
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.mtxny.ibms.widget.QSTitleNavigationView android:id="@id/qsTitleNavi" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <View android:background="@color/textColorGrayF0F0F0" android:layout_width="match_parent" android:layout_height="0.5dp" />
+    <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:progressDrawable="@drawable/progressbar_bg" android:minHeight="1.0dp" style="?android:progressBarStyleHorizontal" />
+    <RelativeLayout android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <WebView android:id="@id/web_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="@dimen/text_size_normal_16" android:textColor="@color/textColorGray666666" android:id="@id/tv_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="16.0dp" />
+    </RelativeLayout>
+</LinearLayout>

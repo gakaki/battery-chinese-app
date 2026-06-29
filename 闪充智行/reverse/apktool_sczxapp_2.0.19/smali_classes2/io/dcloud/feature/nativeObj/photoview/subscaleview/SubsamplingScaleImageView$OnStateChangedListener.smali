@@ -1,0 +1,22 @@
+.class public interface abstract Lio/dcloud/feature/nativeObj/photoview/subscaleview/SubsamplingScaleImageView$OnStateChangedListener;
+.super Ljava/lang/Object;
+.source "r8-map-id-4693bad0aaa94051d701483b5008bd96bc8e944ba1f0761f87775fd00bab3ef9"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/dcloud/feature/nativeObj/photoview/subscaleview/SubsamplingScaleImageView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnStateChangedListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onCenterChanged(Landroid/graphics/PointF;I)V
+.end method
+
+.method public abstract onScaleChanged(FI)V
+.end method

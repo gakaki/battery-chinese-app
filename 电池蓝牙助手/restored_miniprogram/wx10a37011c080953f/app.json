@@ -1,0 +1,17 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/index/device",
+        "pages/index/record",
+        "pages/login/login",
+        "pages/index/report"
+    ],
+    "window": {
+        "navigationBarTextStyle": "white",
+        "navigationBarTitleText": "uni-app",
+        "navigationBarBackgroundColor": "#FFF",
+        "backgroundTextStyle": "light",
+        "backgroundColor": "#ffffff",
+        "navigationStyle": "custom"
+    }
+}

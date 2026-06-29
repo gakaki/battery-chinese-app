@@ -1,0 +1,7 @@
+<view class="battery-parent text-sm">
+    <view class="battery">
+        <image class="battery-icon" src="../static/index/icon_small_battery.png"></image>
+        <progress class="battery-pro" percent="{{getProgress}}" activeColor="#0d68fa" stroke-width="20"></progress>
+        <view class="battery-name">{{name}}</view>
+    </view>
+</view>

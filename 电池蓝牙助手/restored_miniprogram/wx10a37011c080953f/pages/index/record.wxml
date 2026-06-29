@@ -1,0 +1,9 @@
+<view class="list">
+    <block wx:for="{{list}}" wx:key="id">
+        <view class="item">
+            <view class="h">
+                <view class="flex-sub">{{item.serialNo || item.createTime || '故障记录'}}</view>
+            </view>
+        </view>
+    </block>
+</view>

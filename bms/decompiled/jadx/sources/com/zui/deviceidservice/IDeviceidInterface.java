@@ -1,0 +1,66 @@
+package com.zui.deviceidservice;
+
+import android.os.Binder;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface IDeviceidInterface extends IInterface {
+
+    public static abstract class Stub extends Binder implements IDeviceidInterface {
+
+        private static class Proxy implements IDeviceidInterface {
+
+            /* JADX INFO: renamed from: a */
+            private IBinder f4668a;
+
+            Proxy(IBinder iBinder) {
+                this.f4668a = iBinder;
+            }
+
+            @Override // com.zui.deviceidservice.IDeviceidInterface
+            /* JADX INFO: renamed from: a */
+            public native boolean mo5054a();
+
+            @Override // android.os.IInterface
+            public native IBinder asBinder();
+
+            @Override // com.zui.deviceidservice.IDeviceidInterface
+            public native String getAAID(String str);
+
+            @Override // com.zui.deviceidservice.IDeviceidInterface
+            public native String getOAID();
+
+            @Override // com.zui.deviceidservice.IDeviceidInterface
+            public native String getUDID();
+
+            @Override // com.zui.deviceidservice.IDeviceidInterface
+            public native String getVAID(String str);
+        }
+
+        public Stub() {
+            attachInterface(this, "com.zui.deviceidservice.IDeviceidInterface");
+        }
+
+        /* JADX INFO: renamed from: a */
+        public static native IDeviceidInterface m5055a(IBinder iBinder);
+
+        @Override // android.os.IInterface
+        public native IBinder asBinder();
+
+        @Override // android.os.Binder
+        public native boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2);
+    }
+
+    /* JADX INFO: renamed from: a */
+    boolean mo5054a();
+
+    String getAAID(String str);
+
+    String getOAID();
+
+    String getUDID();
+
+    String getVAID(String str);
+}

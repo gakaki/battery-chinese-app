@@ -1,0 +1,8 @@
+<view class="circle-progress-bar data-v-02e19edf" style="width:{{width || 350}}rpx;height:{{width || 350}}rpx;">
+    <view class="bg data-v-02e19edf"></view>
+    <view class="border-back data-v-02e19edf"></view>
+    <view class="circle data-v-02e19edf"></view>
+    <view class="center data-v-02e19edf">
+        <slot></slot>
+    </view>
+</view>
